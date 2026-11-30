@@ -1,31 +1,85 @@
 {
   "initialCapital": 100000,
-  "cash": 93821.7999999999,
-  "realizedPnl": -1205.4000000000087,
+  "cash": 86568.4999999999,
+  "realizedPnl": -957.600000000009,
   "positions": [
     {
       "id": "position-1795771142240-744238c00fb15",
       "symbol": "2355.TW",
       "name": "敬鵬",
-      "shares": 84,
+      "shares": 42,
       "entryPrice": 59.2,
-      "entryAmount": 4972.8,
-      "stopLossPrice": 51.32,
-      "takeProfit1": 69.17,
-      "takeProfit2": 77.48,
+      "entryAmount": 2486.4,
+      "stopLossPrice": 51.97,
+      "takeProfit1": 75.23,
+      "takeProfit2": 83.66,
       "openedAt": "2026-11-27T09:19:02.240Z",
       "openedTradingDate": "2026-11-27",
       "tradeStyle": "波段持有",
       "automationAction": "小量試單",
       "positionSizePct": 20,
-      "lastPrice": 59.2,
-      "lastValue": 4972.8,
+      "lastPrice": 65.1,
+      "lastValue": 2734.2,
+      "unrealizedPnl": 247.79999999999964,
+      "unrealizedPnlPct": 9.966216216216202,
+      "lastAnalysisAt": "2026-11-30T09:15:54.802Z"
+    },
+    {
+      "id": "position-1796030212757-c609559711d6f",
+      "symbol": "6925.TWO",
+      "name": "意藍",
+      "shares": 85,
+      "entryPrice": 117.5,
+      "entryAmount": 9987.5,
+      "stopLossPrice": 99.54,
+      "takeProfit1": 139.99,
+      "takeProfit2": 158.73,
+      "openedAt": "2026-11-30T09:16:52.757Z",
+      "openedTradingDate": "2026-11-30",
+      "tradeStyle": "波段持有",
+      "automationAction": "小量試單",
+      "positionSizePct": 20,
+      "lastPrice": 117.5,
+      "lastValue": 9987.5,
       "unrealizedPnl": 0,
       "unrealizedPnlPct": 0,
-      "lastAnalysisAt": "2026-11-27T16:31:26.077Z"
+      "lastAnalysisAt": "2026-11-30T09:16:52.757Z"
     }
   ],
   "trades": [
+    {
+      "side": "BUY",
+      "symbol": "6925.TWO",
+      "name": "意藍",
+      "price": 117.5,
+      "shares": 85,
+      "amount": 9987.5,
+      "cashAfter": 86568.4999999999,
+      "reason": "可小量試單，波段持有/趨勢續抱，AI 動作 小量試單，3-5 天上漲機率 88%，風控版 risk-guard-v2-2026-08-13。",
+      "source": "TWSE/TPEX 官方全市場日行情，先全市場初選，再完整分析前 48 檔",
+      "positionId": "position-1796030212757-c609559711d6f",
+      "id": "trade-1796030212757-31ffbc413e3e3",
+      "createdAt": "2026-11-30T09:16:52.757Z",
+      "tradingDate": "2026-11-30"
+    },
+    {
+      "side": "PARTIAL_SELL",
+      "symbol": "2355.TW",
+      "name": "敬鵬",
+      "price": 65.1,
+      "shares": 42,
+      "amount": 2734.2,
+      "costBasis": 2486.4,
+      "realizedPnl": 247.79999999999973,
+      "realizedPnlPct": 9.966216216216205,
+      "cashAfter": 96555.9999999999,
+      "reason": "AI 顯示減碼訊號：第一目標 75.23 元 先賣 1/3 到 1/2，第二目標 83.66 元 再分批。",
+      "source": "github-actions-real-time-analysis",
+      "positionId": "position-1795771142240-744238c00fb15",
+      "id": "trade-1796030154803-2ab048fba715d",
+      "createdAt": "2026-11-30T09:15:54.803Z",
+      "tradingDate": "2026-11-30"
+    },
     {
       "side": "PARTIAL_SELL",
       "symbol": "2355.TW",
@@ -8137,39 +8191,42 @@
       "id": "trade-1785126668537-1a881cb5eb42e",
       "createdAt": "2026-07-27T04:31:08.537Z",
       "tradingDate": "2026-07-27"
-    },
-    {
-      "side": "PARTIAL_SELL",
-      "symbol": "4127.TWO",
-      "name": "天良",
-      "price": 78.5,
-      "shares": 47,
-      "amount": 3689.5,
-      "cashAfter": 77847,
-      "reason": "AI 顯示減碼訊號：第一目標 89.22 元 先賣 1/3 到 1/2，第二目標 98.16 元 再分批。",
-      "source": "github-actions-real-time-analysis",
-      "positionId": "position-1784882384944-5c1a1e232ec4f",
-      "id": "trade-1785126667478-1a1f356a9921f",
-      "createdAt": "2026-07-27T04:31:07.478Z",
-      "tradingDate": "2026-07-27"
-    },
-    {
-      "side": "PARTIAL_SELL",
-      "symbol": "3702.TW",
-      "name": "大聯大",
-      "price": 114,
-      "shares": 1,
-      "amount": 114,
-      "cashAfter": 74157.5,
-      "reason": "AI 顯示減碼訊號：短線目標先看 123.84 元；若隔日開高無量，先減碼。",
-      "source": "github-actions-real-time-analysis",
-      "positionId": "position-1784869641307-f1e8d85d7591c",
-      "id": "trade-1785126667018-964c69d7b8857",
-      "createdAt": "2026-07-27T04:31:07.018Z",
-      "tradingDate": "2026-07-27"
     }
   ],
   "decisions": [
+    {
+      "symbol": "6925.TWO",
+      "name": "意藍",
+      "decision": "買進",
+      "reason": "突破量能需維持 1.2 倍以上；若無量，等回測 107.03 元。",
+      "finalScore": 62,
+      "tradeStyle": "波段持有",
+      "automationAction": "小量試單",
+      "id": "decision-1796030212757-3132998d88175",
+      "createdAt": "2026-11-30T09:16:52.757Z",
+      "tradingDate": "2026-11-30"
+    },
+    {
+      "symbol": "RISK-GATE",
+      "name": "自動交易風控",
+      "decision": "過濾候選",
+      "reason": "6150.TWO 撼訊：AI 分數 57 低於 58；3-5 天上漲機率 52% 低於 56%；今日漲幅 7.45% 過熱，避免追高 / 6443.TW 元晶：交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確 / 6152.TW 百一：AI 分數 54 低於 58 / 3701.TW 大眾控：AI 分數 57 低於 58；3-5 天上漲機率 55% 低於 56%；今日漲幅 9.98% 過熱，避免追高 / 2413.TW 環科：推薦等級為 等待回檔；AI 動作為 等待；交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；風險報酬比 1:0.61 低於 0.9；今日漲幅 10% 過熱，避免追高",
+      "id": "decision-1796030212757-d769fe4e6311f",
+      "createdAt": "2026-11-30T09:16:52.757Z",
+      "tradingDate": "2026-11-30"
+    },
+    {
+      "symbol": "2355.TW",
+      "name": "敬鵬",
+      "decision": "部分賣出",
+      "reason": "AI 顯示減碼訊號：第一目標 75.23 元 先賣 1/3 到 1/2，第二目標 83.66 元 再分批。",
+      "finalScore": 60,
+      "tradeStyle": "波段持有",
+      "automationAction": "小量試單",
+      "id": "decision-1796030154803-dae846571bcea",
+      "createdAt": "2026-11-30T09:15:54.803Z",
+      "tradingDate": "2026-11-30"
+    },
     {
       "symbol": "MARKET",
       "name": "全市場",
@@ -13560,45 +13617,18 @@
       "id": "decision-1789644851784-8d52959898646",
       "createdAt": "2026-09-17T11:34:11.784Z",
       "tradingDate": "2026-09-17"
-    },
-    {
-      "symbol": "2409.TW",
-      "name": "友達",
-      "decision": "禁止當沖，暫不賣",
-      "reason": "AI 顯示減碼訊號：第一目標 33.23 元 先賣 1/3 到 1/2，第二目標 35.92 元 再分批。",
-      "finalScore": 61,
-      "tradeStyle": "波段持有",
-      "automationAction": "小量試單",
-      "id": "decision-1789644835816-f64e69ebbe769",
-      "createdAt": "2026-09-17T11:33:55.816Z",
-      "tradingDate": "2026-09-17"
-    },
-    {
-      "symbol": "6505.TW",
-      "name": "台塑化",
-      "decision": "續抱",
-      "reason": "今日已執行過一次減碼，避免 GitHub Actions 盤中重複賣一半。",
-      "finalScore": 58,
-      "tradeStyle": "波段持有",
-      "automationAction": "小量試單",
-      "id": "decision-1789644835452-b750eef07e5c",
-      "createdAt": "2026-09-17T11:33:55.452Z",
-      "tradingDate": "2026-09-17"
-    },
-    {
-      "symbol": "2885.TW",
-      "name": "元大金",
-      "decision": "續抱",
-      "reason": "今日已執行過一次減碼，避免 GitHub Actions 盤中重複賣一半。",
-      "finalScore": 60,
-      "tradeStyle": "中線常抱",
-      "automationAction": "續抱",
-      "id": "decision-1789644835097-b4c1bdb461c19",
-      "createdAt": "2026-09-17T11:33:55.097Z",
-      "tradingDate": "2026-09-17"
     }
   ],
   "equity": [
+    {
+      "id": "equity-1796030212757-dcad0bb8c05c3",
+      "createdAt": "2026-11-30T09:16:52.757Z",
+      "tradingDate": "2026-11-30",
+      "cash": 86568.4999999999,
+      "positionValue": 12721.7,
+      "totalEquity": 99290.1999999999,
+      "realizedPnl": -957.600000000009
+    },
     {
       "id": "equity-1795797102943-318515ab5294c",
       "createdAt": "2026-11-27T16:31:42.943Z",
@@ -15929,17 +15959,8 @@
       "positionValue": 27514.8,
       "totalEquity": 97222.39999999997,
       "realizedPnl": -1392.4000000000026
-    },
-    {
-      "id": "equity-1785401134698-d41cad5430b5",
-      "createdAt": "2026-07-30T08:45:34.698Z",
-      "tradingDate": "2026-07-30",
-      "cash": 69539.59999999996,
-      "positionValue": 25736.800000000003,
-      "totalEquity": 95276.39999999997,
-      "realizedPnl": -1406.0000000000025
     }
   ],
-  "lastRunAt": "2026-11-27T16:31:15.950Z",
+  "lastRunAt": "2026-11-30T09:15:48.824Z",
   "strategyVersion": "risk-guard-v2-2026-08-13"
 }
