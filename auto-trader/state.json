@@ -22,7 +22,7 @@
       "lastValue": 2440,
       "unrealizedPnl": -48,
       "unrealizedPnlPct": -1.929260450160772,
-      "lastAnalysisAt": "2026-12-04T13:36:39.752Z"
+      "lastAnalysisAt": "2026-12-04T14:41:01.286Z"
     },
     {
       "id": "position-1796177197525-78f766b6939d7",
@@ -43,7 +43,7 @@
       "lastValue": 2383.2000000000003,
       "unrealizedPnl": -126,
       "unrealizedPnlPct": -5.021520803443328,
-      "lastAnalysisAt": "2026-12-04T13:36:40.627Z"
+      "lastAnalysisAt": "2026-12-04T14:41:02.346Z"
     }
   ],
   "trades": [
@@ -8232,6 +8232,48 @@
       "name": "全市場",
       "decision": "沒有買入",
       "reason": "全市場推薦清單沒有同時符合買入候選/可小量試單、AI 可開倉/小量試單與禁當沖限制。",
+      "id": "decision-1796395276638-11be73ea05262",
+      "createdAt": "2026-12-04T14:41:16.638Z",
+      "tradingDate": "2026-12-04"
+    },
+    {
+      "symbol": "RISK-GATE",
+      "name": "自動交易風控",
+      "decision": "過濾候選",
+      "reason": "2603.TW 長榮：推薦等級為 接近買點；AI 動作為 續抱 / 9933.TW 中鼎：交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；風險報酬比 1:0.74 低於 0.9 / 1303.TW 南亞：交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；AI 分數 55 低於 58；今日跌幅 -4.19% 偏弱，避免接刀 / 2355.TW 敬鵬：推薦等級為 等待回檔；AI 動作為 等待；交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；風險報酬比 1:0.64 低於 0.9；今日跌幅 -4.04% 偏弱，避免接刀；近 3 天已賣出或禁止賣出過，先冷卻 / 6919.TW 康霈*：交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；AI 分數 55 低於 58；風險報酬比 1:0.88 低於 0.9；今日漲幅 10% 過熱，避免追高",
+      "id": "decision-1796395276638-b92e7127bfb43",
+      "createdAt": "2026-12-04T14:41:16.638Z",
+      "tradingDate": "2026-12-04"
+    },
+    {
+      "symbol": "1802.TW",
+      "name": "台玻",
+      "decision": "續抱",
+      "reason": "停損線 60.05 元 不可下修。",
+      "finalScore": 50,
+      "tradeStyle": "暫不交易",
+      "automationAction": "等待",
+      "id": "decision-1796395262346-5d92e3afc6f27",
+      "createdAt": "2026-12-04T14:41:02.346Z",
+      "tradingDate": "2026-12-04"
+    },
+    {
+      "symbol": "3701.TW",
+      "name": "大眾控",
+      "decision": "續抱",
+      "reason": "收盤跌破 55.13 元 或跌破 MA20 後無法收回，應降低部位。",
+      "finalScore": 54,
+      "tradeStyle": "波段持有",
+      "automationAction": "等待",
+      "id": "decision-1796395261286-77635dffb4e14",
+      "createdAt": "2026-12-04T14:41:01.286Z",
+      "tradingDate": "2026-12-04"
+    },
+    {
+      "symbol": "MARKET",
+      "name": "全市場",
+      "decision": "沒有買入",
+      "reason": "全市場推薦清單沒有同時符合買入候選/可小量試單、AI 可開倉/小量試單與禁當沖限制。",
       "id": "decision-1796391415581-f9080bbe40b78",
       "createdAt": "2026-12-04T13:36:55.581Z",
       "tradingDate": "2026-12-04"
@@ -13602,54 +13644,18 @@
       "id": "decision-1790055502166-505672020e1ae",
       "createdAt": "2026-09-22T05:38:22.166Z",
       "tradingDate": "2026-09-22"
-    },
-    {
-      "symbol": "3029.TW",
-      "name": "零壹",
-      "decision": "部分賣出",
-      "reason": "AI 顯示減碼訊號：第一目標 130.26 元 先檢查量價，第二目標 137.97 元 分批獲利。",
-      "finalScore": 65,
-      "tradeStyle": "中線常抱",
-      "automationAction": "續抱",
-      "id": "decision-1790055476589-891e1f1eccfc9",
-      "createdAt": "2026-09-22T05:37:56.589Z",
-      "tradingDate": "2026-09-22"
-    },
-    {
-      "symbol": "3017.TW",
-      "name": "奇鋐",
-      "decision": "賣出",
-      "reason": "剩餘部位低於 3,000 元，不再零碎減碼，直接結束交易。",
-      "finalScore": 57,
-      "tradeStyle": "波段持有",
-      "automationAction": "小量試單",
-      "id": "decision-1790055476241-de372abb62dda",
-      "createdAt": "2026-09-22T05:37:56.241Z",
-      "tradingDate": "2026-09-22"
-    },
-    {
-      "symbol": "2489.TW",
-      "name": "瑞軒",
-      "decision": "續抱",
-      "reason": "收盤跌破 39.36 元 或跌破 MA20 後無法收回，應降低部位。",
-      "finalScore": 54,
-      "tradeStyle": "波段持有",
-      "automationAction": "小量試單",
-      "id": "decision-1790055475872-f5d29e2d7110a",
-      "createdAt": "2026-09-22T05:37:55.872Z",
-      "tradingDate": "2026-09-22"
-    },
-    {
-      "symbol": "MARKET",
-      "name": "全市場",
-      "decision": "沒有買入",
-      "reason": "全市場推薦清單沒有同時符合買入候選/可小量試單、AI 可開倉/小量試單與禁當沖限制。",
-      "id": "decision-1789994471490-a4fd0a3d0643b",
-      "createdAt": "2026-09-21T12:41:11.490Z",
-      "tradingDate": "2026-09-21"
     }
   ],
   "equity": [
+    {
+      "id": "equity-1796395276638-6c1b7189164e1",
+      "createdAt": "2026-12-04T14:41:16.638Z",
+      "tradingDate": "2026-12-04",
+      "cash": 94295.54999999989,
+      "positionValue": 4823.200000000001,
+      "totalEquity": 99118.74999999988,
+      "realizedPnl": -707.25000000001
+    },
     {
       "id": "equity-1796391415581-87ba0c25a2e45",
       "createdAt": "2026-12-04T13:36:55.581Z",
@@ -15980,17 +15986,8 @@
       "positionValue": 14473.25,
       "totalEquity": 97002.59999999996,
       "realizedPnl": -2893.600000000004
-    },
-    {
-      "id": "equity-1785824837537-3979c9f904662",
-      "createdAt": "2026-08-04T06:27:17.537Z",
-      "tradingDate": "2026-08-04",
-      "cash": 82280.49999999996,
-      "positionValue": 14722.1,
-      "totalEquity": 97002.59999999996,
-      "realizedPnl": -2890.800000000004
     }
   ],
-  "lastRunAt": "2026-12-04T13:36:28.432Z",
+  "lastRunAt": "2026-12-04T14:40:51.864Z",
   "strategyVersion": "risk-guard-v2-2026-08-13"
 }
