@@ -1,7 +1,7 @@
 {
   "initialCapital": 100000,
-  "cash": 94295.54999999989,
-  "realizedPnl": -707.25000000001,
+  "cash": 96441.14999999989,
+  "realizedPnl": -1070.8500000000104,
   "positions": [
     {
       "id": "position-1796143895825-0d7767776b75",
@@ -10,43 +10,40 @@
       "shares": 40,
       "entryPrice": 62.2,
       "entryAmount": 2488,
-      "stopLossPrice": 55.13,
+      "stopLossPrice": 50.93,
       "takeProfit1": 76.4,
-      "takeProfit2": 85.8,
+      "takeProfit2": 85.94,
       "openedAt": "2026-12-01T16:51:35.825Z",
-      "openedTradingDate": "2026-12-02",
-      "tradeStyle": "波段持有",
-      "automationAction": "等待",
-      "positionSizePct": 0,
-      "lastPrice": 61,
-      "lastValue": 2440,
-      "unrealizedPnl": -48,
-      "unrealizedPnlPct": -1.929260450160772,
-      "lastAnalysisAt": "2026-12-04T14:41:01.286Z"
-    },
-    {
-      "id": "position-1796177197525-78f766b6939d7",
-      "symbol": "1802.TW",
-      "name": "台玻",
-      "shares": 36,
-      "entryPrice": 69.7,
-      "entryAmount": 2509.2000000000003,
-      "stopLossPrice": 60.05,
-      "takeProfit1": 89.5,
-      "takeProfit2": 99.5,
-      "openedAt": "2026-12-02T02:06:37.525Z",
       "openedTradingDate": "2026-12-02",
       "tradeStyle": "暫不交易",
       "automationAction": "等待",
       "positionSizePct": 0,
-      "lastPrice": 66.2,
-      "lastValue": 2383.2000000000003,
-      "unrealizedPnl": -126,
-      "unrealizedPnlPct": -5.021520803443328,
-      "lastAnalysisAt": "2026-12-04T14:41:02.346Z"
+      "lastPrice": 58.3,
+      "lastValue": 2332,
+      "unrealizedPnl": -156,
+      "unrealizedPnlPct": -6.270096463022508,
+      "lastAnalysisAt": "2026-12-07T09:14:32.630Z"
     }
   ],
   "trades": [
+    {
+      "side": "SELL",
+      "symbol": "1802.TW",
+      "name": "台玻",
+      "price": 59.6,
+      "shares": 36,
+      "amount": 2145.6,
+      "costBasis": 2509.2000000000003,
+      "realizedPnl": -363.60000000000036,
+      "realizedPnlPct": -14.490674318507905,
+      "cashAfter": 96441.14999999989,
+      "reason": "現價跌破停損線 65.17 元",
+      "source": "github-actions-real-time-analysis",
+      "positionId": "position-1796177197525-78f766b6939d7",
+      "id": "trade-1796634873906-4d60cd81978a1",
+      "createdAt": "2026-12-07T09:14:33.906Z",
+      "tradingDate": "2026-12-07"
+    },
     {
       "side": "SELL",
       "symbol": "6443.TW",
@@ -8209,24 +8206,51 @@
       "id": "trade-1785383437053-92cb0bcf30f81",
       "createdAt": "2026-07-30T03:50:37.053Z",
       "tradingDate": "2026-07-30"
-    },
-    {
-      "side": "PARTIAL_SELL",
-      "symbol": "3441.TWO",
-      "name": "聯一光電",
-      "price": 84.8,
-      "shares": 24,
-      "amount": 2035.1999999999998,
-      "cashAfter": 78071.59999999998,
-      "reason": "AI 顯示減碼訊號：短線目標先看 95.51 元；若隔日開高無量，先減碼。",
-      "source": "github-actions-real-time-analysis",
-      "positionId": "position-1785219568981-d036ccd86a229",
-      "id": "trade-1785315230961-f8c9008997356",
-      "createdAt": "2026-07-29T08:53:50.961Z",
-      "tradingDate": "2026-07-29"
     }
   ],
   "decisions": [
+    {
+      "symbol": "MARKET",
+      "name": "全市場",
+      "decision": "沒有買入",
+      "reason": "全市場推薦清單沒有同時符合買入候選/可小量試單、AI 可開倉/小量試單與禁當沖限制。",
+      "id": "decision-1796634903794-41c8928c2efc9",
+      "createdAt": "2026-12-07T09:15:03.794Z",
+      "tradingDate": "2026-12-07"
+    },
+    {
+      "symbol": "RISK-GATE",
+      "name": "自動交易風控",
+      "decision": "過濾候選",
+      "reason": "1416.TW 廣豐：AI 分數 57 低於 58；今日跌幅 -4.23% 偏弱，避免接刀 / 6140.TWO 訊達電腦：風險報酬比 1:0.89 低於 0.9 / 1259.TWO 安心：AI 分數 57 低於 58；3-5 天上漲機率 52% 低於 56%；今日漲幅 7.63% 過熱，避免追高 / 4174.TWO 浩鼎：推薦等級為 等待回檔；AI 動作為 等待；交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；風險報酬比 1:0.63 低於 0.9；今日漲幅 9.96% 過熱，避免追高 / 3685.TWO 元創精密：推薦等級為 等待回檔；AI 動作為 等待；交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；風險報酬比 1:0.67 低於 0.9",
+      "id": "decision-1796634903794-717fc4957e7e9",
+      "createdAt": "2026-12-07T09:15:03.794Z",
+      "tradingDate": "2026-12-07"
+    },
+    {
+      "symbol": "1802.TW",
+      "name": "台玻",
+      "decision": "賣出",
+      "reason": "現價跌破停損線 65.17 元",
+      "finalScore": 46,
+      "tradeStyle": "暫不交易",
+      "automationAction": "減碼",
+      "id": "decision-1796634873906-76a02ba4cf122",
+      "createdAt": "2026-12-07T09:14:33.906Z",
+      "tradingDate": "2026-12-07"
+    },
+    {
+      "symbol": "3701.TW",
+      "name": "大眾控",
+      "decision": "續抱",
+      "reason": "停損線 50.93 元 不可下修。",
+      "finalScore": 54,
+      "tradeStyle": "暫不交易",
+      "automationAction": "等待",
+      "id": "decision-1796634872631-e9a73d4284729",
+      "createdAt": "2026-12-07T09:14:32.631Z",
+      "tradingDate": "2026-12-07"
+    },
     {
       "symbol": "MARKET",
       "name": "全市場",
@@ -13602,51 +13626,18 @@
       "id": "decision-1790072362245-6d11120d64212",
       "createdAt": "2026-09-22T10:19:22.245Z",
       "tradingDate": "2026-09-22"
-    },
-    {
-      "symbol": "3029.TW",
-      "name": "零壹",
-      "decision": "續抱",
-      "reason": "今日已執行過一次減碼，避免 GitHub Actions 盤中重複賣一半。",
-      "finalScore": 65,
-      "tradeStyle": "中線常抱",
-      "automationAction": "續抱",
-      "id": "decision-1790072353913-f665966b48a7c",
-      "createdAt": "2026-09-22T10:19:13.913Z",
-      "tradingDate": "2026-09-22"
-    },
-    {
-      "symbol": "2489.TW",
-      "name": "瑞軒",
-      "decision": "續抱",
-      "reason": "收盤跌破 39.36 元 或跌破 MA20 後無法收回，應降低部位。",
-      "finalScore": 54,
-      "tradeStyle": "波段持有",
-      "automationAction": "小量試單",
-      "id": "decision-1790072353106-9dc6a11e62afe",
-      "createdAt": "2026-09-22T10:19:13.106Z",
-      "tradingDate": "2026-09-22"
-    },
-    {
-      "symbol": "MARKET",
-      "name": "全市場",
-      "decision": "沒有買入",
-      "reason": "全市場推薦清單沒有同時符合買入候選/可小量試單、AI 可開倉/小量試單與禁當沖限制。",
-      "id": "decision-1790055502166-292d57e0caac9",
-      "createdAt": "2026-09-22T05:38:22.166Z",
-      "tradingDate": "2026-09-22"
-    },
-    {
-      "symbol": "RISK-GATE",
-      "name": "自動交易風控",
-      "decision": "過濾候選",
-      "reason": "2883.TW 凱基金：交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；風險報酬比 1:0.71 低於 0.9 / 6213.TW 聯茂：AI 分數 57 低於 58 / 2308.TW 台達電：交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；風險報酬比 1:0.84 低於 0.9 / 8215.TW 明基材：推薦等級為 等待回檔；AI 動作為 等待；交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；風險報酬比 1:0.68 低於 0.9；今日跌幅 -5.66% 偏弱，避免接刀 / 3094.TW 聯傑：推薦等級為 等待回檔；AI 動作為 等待；交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；風險報酬比 1:0.59 低於 0.9；今日跌幅 -7.39% 偏弱，避免接刀",
-      "id": "decision-1790055502166-505672020e1ae",
-      "createdAt": "2026-09-22T05:38:22.166Z",
-      "tradingDate": "2026-09-22"
     }
   ],
   "equity": [
+    {
+      "id": "equity-1796634903794-e06409a1a68fe",
+      "createdAt": "2026-12-07T09:15:03.794Z",
+      "tradingDate": "2026-12-07",
+      "cash": 96441.14999999989,
+      "positionValue": 2332,
+      "totalEquity": 98773.14999999989,
+      "realizedPnl": -1070.8500000000104
+    },
     {
       "id": "equity-1796395276638-6c1b7189164e1",
       "createdAt": "2026-12-04T14:41:16.638Z",
@@ -15977,17 +15968,8 @@
       "positionValue": 14625.1,
       "totalEquity": 98280.79999999997,
       "realizedPnl": -2821.900000000004
-    },
-    {
-      "id": "equity-1785833486984-504fde3e7a6f5",
-      "createdAt": "2026-08-04T08:51:26.984Z",
-      "tradingDate": "2026-08-04",
-      "cash": 82529.34999999996,
-      "positionValue": 14473.25,
-      "totalEquity": 97002.59999999996,
-      "realizedPnl": -2893.600000000004
     }
   ],
-  "lastRunAt": "2026-12-04T14:40:51.864Z",
+  "lastRunAt": "2026-12-07T09:14:04.516Z",
   "strategyVersion": "risk-guard-v2-2026-08-13"
 }
