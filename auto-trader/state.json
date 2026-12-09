@@ -1,7 +1,7 @@
 {
   "initialCapital": 100000,
-  "cash": 80571.5499999999,
-  "realizedPnl": -499.85000000001037,
+  "cash": 86767.5499999999,
+  "realizedPnl": -636.6500000000101,
   "positions": [
     {
       "id": "position-1796670250350-1f0a0e6b2e1f8",
@@ -15,59 +15,95 @@
       "takeProfit2": 52.61,
       "openedAt": "2026-12-07T19:04:10.350Z",
       "openedTradingDate": "2026-12-08",
-      "tradeStyle": "波段持有",
-      "automationAction": "小量試單",
-      "positionSizePct": 20,
+      "tradeStyle": "暫不交易",
+      "automationAction": "等待",
+      "positionSizePct": 0,
       "lastPrice": 38.1,
       "lastValue": 5029.2,
       "unrealizedPnl": 46.19999999999982,
       "unrealizedPnlPct": 0.927152317880791,
-      "lastAnalysisAt": "2026-12-09T12:10:38.961Z"
+      "lastAnalysisAt": "2026-12-09T20:41:34.492Z"
     },
     {
       "id": "position-1796729391528-9da4825f7e5c5",
       "symbol": "4533.TWO",
       "name": "協易機",
-      "shares": 152,
+      "shares": 76,
       "entryPrice": 32.8,
-      "entryAmount": 4985.599999999999,
-      "stopLossPrice": 27.4,
+      "entryAmount": 2492.7999999999997,
+      "stopLossPrice": 27.34,
       "takeProfit1": 36.55,
-      "takeProfit2": 40.72,
+      "takeProfit2": 40.87,
       "openedAt": "2026-12-08T11:29:51.528Z",
       "openedTradingDate": "2026-12-08",
-      "tradeStyle": "暫不交易",
-      "automationAction": "等待",
-      "positionSizePct": 0,
+      "tradeStyle": "波段持有",
+      "automationAction": "小量試單",
+      "positionSizePct": 20,
       "lastPrice": 31,
-      "lastValue": 4712,
-      "unrealizedPnl": -273.59999999999945,
-      "unrealizedPnlPct": -5.48780487804877,
-      "lastAnalysisAt": "2026-12-09T12:10:39.975Z"
+      "lastValue": 2356,
+      "unrealizedPnl": -136.79999999999978,
+      "unrealizedPnlPct": -5.487804878048772,
+      "lastAnalysisAt": "2026-12-09T20:41:35.523Z"
     },
     {
       "id": "position-1796818255772-7d14525419601",
       "symbol": "6446.TW",
       "name": "藥華藥",
-      "shares": 7,
+      "shares": 4,
       "entryPrice": 1280,
-      "entryAmount": 8960,
-      "stopLossPrice": 1185.71,
-      "takeProfit1": 1418.86,
-      "takeProfit2": 1534.57,
+      "entryAmount": 5120,
+      "stopLossPrice": 1184.43,
+      "takeProfit1": 1422.71,
+      "takeProfit2": 1541.64,
       "openedAt": "2026-12-09T12:10:55.772Z",
       "openedTradingDate": "2026-12-09",
       "tradeStyle": "波段持有",
       "automationAction": "小量試單",
       "positionSizePct": 20,
       "lastPrice": 1280,
-      "lastValue": 8960,
+      "lastValue": 5120,
       "unrealizedPnl": 0,
       "unrealizedPnlPct": 0,
-      "lastAnalysisAt": "2026-12-09T12:10:55.772Z"
+      "lastAnalysisAt": "2026-12-09T20:41:36.161Z"
     }
   ],
   "trades": [
+    {
+      "side": "PARTIAL_SELL",
+      "symbol": "6446.TW",
+      "name": "藥華藥",
+      "price": 1280,
+      "shares": 3,
+      "amount": 3840,
+      "costBasis": 3840,
+      "realizedPnl": 0,
+      "realizedPnlPct": 0,
+      "cashAfter": 86767.5499999999,
+      "reason": "AI 顯示減碼訊號：第一目標 1422.71 元 先賣 1/3 到 1/2，第二目標 1541.64 元 再分批。",
+      "source": "github-actions-real-time-analysis",
+      "positionId": "position-1796818255772-7d14525419601",
+      "id": "trade-1796848896161-840e9056c3c1c",
+      "createdAt": "2026-12-09T20:41:36.161Z",
+      "tradingDate": "2026-12-10"
+    },
+    {
+      "side": "PARTIAL_SELL",
+      "symbol": "4533.TWO",
+      "name": "協易機",
+      "price": 31,
+      "shares": 76,
+      "amount": 2356,
+      "costBasis": 2492.7999999999997,
+      "realizedPnl": -136.79999999999973,
+      "realizedPnlPct": -5.48780487804877,
+      "cashAfter": 82927.5499999999,
+      "reason": "AI 顯示減碼訊號：第一目標 36.55 元 先賣 1/3 到 1/2，第二目標 40.87 元 再分批。",
+      "source": "github-actions-real-time-analysis",
+      "positionId": "position-1796729391528-9da4825f7e5c5",
+      "id": "trade-1796848895523-15a89178c47c6",
+      "createdAt": "2026-12-09T20:41:35.523Z",
+      "tradingDate": "2026-12-10"
+    },
     {
       "side": "BUY",
       "symbol": "6446.TW",
@@ -8227,39 +8263,63 @@
       "id": "trade-1785482483059-b9c7ff027de96",
       "createdAt": "2026-07-31T07:21:23.059Z",
       "tradingDate": "2026-07-31"
-    },
-    {
-      "side": "PARTIAL_SELL",
-      "symbol": "4541.TWO",
-      "name": "晟田",
-      "price": 60,
-      "shares": 105,
-      "amount": 6300,
-      "cashAfter": 76007.59999999996,
-      "reason": "AI 顯示減碼訊號：若反彈量縮或跌破 52.27 元，應優先離場。",
-      "source": "github-actions-real-time-analysis",
-      "positionId": "position-1784882384944-048c8bef0ec22",
-      "id": "trade-1785482480348-01610722a11c9",
-      "createdAt": "2026-07-31T07:21:20.348Z",
-      "tradingDate": "2026-07-31"
-    },
-    {
-      "side": "PARTIAL_SELL",
-      "symbol": "3441.TWO",
-      "name": "聯一光電",
-      "price": 84,
-      "shares": 2,
-      "amount": 168,
-      "cashAfter": 69707.59999999996,
-      "reason": "AI 顯示減碼訊號：短線目標先看 96.64 元；若隔日開高無量，先減碼。",
-      "source": "github-actions-real-time-analysis",
-      "positionId": "position-1785219568981-d036ccd86a229",
-      "id": "trade-1785471407434-072540ee5138a",
-      "createdAt": "2026-07-31T04:16:47.434Z",
-      "tradingDate": "2026-07-31"
     }
   ],
   "decisions": [
+    {
+      "symbol": "MARKET",
+      "name": "全市場",
+      "decision": "沒有買入",
+      "reason": "全市場推薦清單沒有同時符合買入候選/可小量試單、AI 可開倉/小量試單與禁當沖限制。",
+      "id": "decision-1796848928888-300d199cbc928",
+      "createdAt": "2026-12-09T20:42:08.888Z",
+      "tradingDate": "2026-12-10"
+    },
+    {
+      "symbol": "RISK-GATE",
+      "name": "自動交易風控",
+      "decision": "過濾候選",
+      "reason": "3701.TW 大眾控：近 3 天已賣出或禁止賣出過，先冷卻 / 1216.TW 統一：交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；AI 分數 57 低於 58；3-5 天上漲機率 52% 低於 56% / 4174.TWO 浩鼎：推薦等級為 等待回檔；AI 動作為 等待；交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；風險報酬比 1:0.6 低於 0.9；今日漲幅 9.95% 過熱，避免追高 / 6919.TW 康霈*：交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；風險報酬比 1:0.76 低於 0.9 / 2395.TW 研華：交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；風險報酬比 1:0.75 低於 0.9",
+      "id": "decision-1796848928888-4b57f0f4bb4e3",
+      "createdAt": "2026-12-09T20:42:08.888Z",
+      "tradingDate": "2026-12-10"
+    },
+    {
+      "symbol": "6446.TW",
+      "name": "藥華藥",
+      "decision": "部分賣出",
+      "reason": "AI 顯示減碼訊號：第一目標 1422.71 元 先賣 1/3 到 1/2，第二目標 1541.64 元 再分批。",
+      "finalScore": 59,
+      "tradeStyle": "波段持有",
+      "automationAction": "小量試單",
+      "id": "decision-1796848896161-b504df179bcca",
+      "createdAt": "2026-12-09T20:41:36.161Z",
+      "tradingDate": "2026-12-10"
+    },
+    {
+      "symbol": "4533.TWO",
+      "name": "協易機",
+      "decision": "部分賣出",
+      "reason": "AI 顯示減碼訊號：第一目標 36.55 元 先賣 1/3 到 1/2，第二目標 40.87 元 再分批。",
+      "finalScore": 58,
+      "tradeStyle": "波段持有",
+      "automationAction": "小量試單",
+      "id": "decision-1796848895523-bac7b6547c8ae",
+      "createdAt": "2026-12-09T20:41:35.523Z",
+      "tradingDate": "2026-12-10"
+    },
+    {
+      "symbol": "6140.TWO",
+      "name": "訊達電腦",
+      "decision": "續抱",
+      "reason": "停損線 30.65 元 不可下修。",
+      "finalScore": 54,
+      "tradeStyle": "暫不交易",
+      "automationAction": "等待",
+      "id": "decision-1796848894492-85512a2429406",
+      "createdAt": "2026-12-09T20:41:34.492Z",
+      "tradingDate": "2026-12-10"
+    },
     {
       "symbol": "6446.TW",
       "name": "藥華藥",
@@ -13629,60 +13689,18 @@
       "id": "decision-1790162855169-8a34b0e2bf03d",
       "createdAt": "2026-09-23T11:27:35.169Z",
       "tradingDate": "2026-09-23"
-    },
-    {
-      "symbol": "RISK-GATE",
-      "name": "自動交易風控",
-      "decision": "過濾候選",
-      "reason": "3543.TW 州巧：AI 分數 53 低於 58 / 2436.TW 偉詮電：3-5 天上漲機率 53% 低於 56% / 6116.TW 彩晶：交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確 / 8046.TW 南電：交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確 / 3481.TW 群創：交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確",
-      "id": "decision-1790162855169-bd064aea7e68c",
-      "createdAt": "2026-09-23T11:27:35.169Z",
-      "tradingDate": "2026-09-23"
-    },
-    {
-      "symbol": "2069.TW",
-      "name": "運錩",
-      "decision": "禁止當沖，暫不賣",
-      "reason": "AI 顯示減碼訊號：第一目標 27.48 元 先賣 1/3 到 1/2，第二目標 29.63 元 再分批。",
-      "finalScore": 60,
-      "tradeStyle": "波段持有",
-      "automationAction": "小量試單",
-      "id": "decision-1790162846581-466d0679507d5",
-      "createdAt": "2026-09-23T11:27:26.581Z",
-      "tradingDate": "2026-09-23"
-    },
-    {
-      "symbol": "2610.TW",
-      "name": "華航",
-      "decision": "續抱",
-      "reason": "停損線 20.17 元 不下修，跌破代表交易假設失效。",
-      "finalScore": 53,
-      "tradeStyle": "暫不交易",
-      "automationAction": "等待",
-      "id": "decision-1790162846074-8e541cfc8a107",
-      "createdAt": "2026-09-23T11:27:26.074Z",
-      "tradingDate": "2026-09-23"
-    },
-    {
-      "symbol": "MARKET",
-      "name": "全市場",
-      "decision": "沒有買入",
-      "reason": "全市場推薦清單沒有同時符合買入候選/可小量試單、AI 可開倉/小量試單與禁當沖限制。",
-      "id": "decision-1790158262774-4f61a3d16ec26",
-      "createdAt": "2026-09-23T10:11:02.774Z",
-      "tradingDate": "2026-09-23"
-    },
-    {
-      "symbol": "RISK-GATE",
-      "name": "自動交易風控",
-      "decision": "過濾候選",
-      "reason": "6116.TW 彩晶：交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確 / 8046.TW 南電：交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確 / 5425.TWO 台半：交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確 / 3491.TWO 昇達科：AI 分數 55 低於 58 / 3189.TW 景碩：AI 分數 57 低於 58；風險報酬比 1:0.82 低於 0.9",
-      "id": "decision-1790158262774-6ecbda4a034f8",
-      "createdAt": "2026-09-23T10:11:02.774Z",
-      "tradingDate": "2026-09-23"
     }
   ],
   "equity": [
+    {
+      "id": "equity-1796848928888-874dabf82efe6",
+      "createdAt": "2026-12-09T20:42:08.888Z",
+      "tradingDate": "2026-12-10",
+      "cash": 86767.5499999999,
+      "positionValue": 12505.2,
+      "totalEquity": 99272.7499999999,
+      "realizedPnl": -636.6500000000101
+    },
     {
       "id": "equity-1796818255773-b5e894d44450a",
       "createdAt": "2026-12-09T12:10:55.773Z",
@@ -16013,17 +16031,8 @@
       "positionValue": 16691.4,
       "totalEquity": 98205.19999999995,
       "realizedPnl": -1879.4500000000044
-    },
-    {
-      "id": "equity-1785997813899-448cf1d058d5f",
-      "createdAt": "2026-08-06T06:30:13.899Z",
-      "tradingDate": "2026-08-06",
-      "cash": 94389.79999999994,
-      "positionValue": 3815.4,
-      "totalEquity": 98205.19999999994,
-      "realizedPnl": -2012.5500000000043
     }
   ],
-  "lastRunAt": "2026-12-09T12:10:31.403Z",
+  "lastRunAt": "2026-12-09T20:41:22.896Z",
   "strategyVersion": "risk-guard-v2-2026-08-13"
 }
