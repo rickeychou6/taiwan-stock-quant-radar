@@ -1,7 +1,7 @@
 {
   "initialCapital": 100000,
-  "cash": 72248.2499999999,
-  "realizedPnl": -233.45000000000937,
+  "cash": 81504.7499999999,
+  "realizedPnl": -937.2500000000086,
   "positions": [
     {
       "id": "position-1796818255772-7d14525419601",
@@ -22,7 +22,7 @@
       "lastValue": 2570,
       "unrealizedPnl": 10,
       "unrealizedPnlPct": 0.390625,
-      "lastAnalysisAt": "2026-12-11T15:57:26.469Z"
+      "lastAnalysisAt": "2026-12-11T23:17:08.976Z"
     },
     {
       "id": "position-1796914600227-937b04b94729d",
@@ -43,28 +43,7 @@
       "lastValue": 4807.6,
       "unrealizedPnl": -190.39999999999964,
       "unrealizedPnlPct": -3.809523809523802,
-      "lastAnalysisAt": "2026-12-11T15:57:27.474Z"
-    },
-    {
-      "id": "position-1796941676042-7ffdbb54e95ba",
-      "symbol": "2453.TW",
-      "name": "凌群",
-      "shares": 153,
-      "entryPrice": 65.1,
-      "entryAmount": 9960.3,
-      "stopLossPrice": 56.97,
-      "takeProfit1": 69.6,
-      "takeProfit2": 76.45,
-      "openedAt": "2026-12-10T22:27:56.042Z",
-      "openedTradingDate": "2026-12-11",
-      "tradeStyle": "波段持有",
-      "automationAction": "小量試單",
-      "positionSizePct": 20,
-      "lastPrice": 60.5,
-      "lastValue": 9256.5,
-      "unrealizedPnl": -703.7999999999993,
-      "unrealizedPnlPct": -7.066052227342542,
-      "lastAnalysisAt": "2026-12-11T15:57:27.849Z"
+      "lastAnalysisAt": "2026-12-11T23:17:09.787Z"
     },
     {
       "id": "position-1796941676043-b63956b138ed8",
@@ -78,17 +57,35 @@
       "takeProfit2": 105.05,
       "openedAt": "2026-12-10T22:27:56.043Z",
       "openedTradingDate": "2026-12-11",
-      "tradeStyle": "波段持有",
-      "automationAction": "小量試單",
-      "positionSizePct": 20,
+      "tradeStyle": "暫不交易",
+      "automationAction": "等待",
+      "positionSizePct": 0,
       "lastPrice": 76,
       "lastValue": 9500,
       "unrealizedPnl": -500,
       "unrealizedPnlPct": -5,
-      "lastAnalysisAt": "2026-12-11T15:57:28.219Z"
+      "lastAnalysisAt": "2026-12-11T23:17:10.509Z"
     }
   ],
   "trades": [
+    {
+      "side": "SELL",
+      "symbol": "2453.TW",
+      "name": "凌群",
+      "price": 60.5,
+      "shares": 153,
+      "amount": 9256.5,
+      "costBasis": 9960.3,
+      "realizedPnl": -703.7999999999993,
+      "realizedPnlPct": -7.066052227342542,
+      "cashAfter": 81504.7499999999,
+      "reason": "現價跌破停損線 60.87 元",
+      "source": "github-actions-real-time-analysis",
+      "positionId": "position-1796941676042-7ffdbb54e95ba",
+      "id": "trade-1797031030157-7b21408d51a81",
+      "createdAt": "2026-12-11T23:17:10.157Z",
+      "tradingDate": "2026-12-12"
+    },
     {
       "side": "BLOCKED_SELL",
       "symbol": "2471.TW",
@@ -8284,24 +8281,75 @@
       "id": "trade-1785743714021-60d134cfc963a",
       "createdAt": "2026-08-03T07:55:14.021Z",
       "tradingDate": "2026-08-03"
-    },
-    {
-      "side": "PARTIAL_SELL",
-      "symbol": "2451.TW",
-      "name": "創見",
-      "price": 281,
-      "shares": 3,
-      "amount": 843,
-      "cashAfter": 86039.74999999996,
-      "reason": "AI 顯示減碼訊號：短線目標先看 313.72 元；若隔日開高無量，先減碼。",
-      "source": "github-actions-real-time-analysis",
-      "positionId": "position-1785392398111-d8e62836b6e87",
-      "id": "trade-1785743713676-223cf5a482218",
-      "createdAt": "2026-08-03T07:55:13.676Z",
-      "tradingDate": "2026-08-03"
     }
   ],
   "decisions": [
+    {
+      "symbol": "MARKET",
+      "name": "全市場",
+      "decision": "沒有買入",
+      "reason": "全市場推薦清單沒有同時符合買入候選/可小量試單、AI 可開倉/小量試單與禁當沖限制。",
+      "id": "decision-1797031045908-47072313e30d9",
+      "createdAt": "2026-12-11T23:17:25.908Z",
+      "tradingDate": "2026-12-12"
+    },
+    {
+      "symbol": "RISK-GATE",
+      "name": "自動交易風控",
+      "decision": "過濾候選",
+      "reason": "2221.TWO 大甲：交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；AI 分數 54 低於 58 / 6938.TWO 藍新資訊：推薦等級為 等待回檔；AI 動作為 等待；風險報酬比 1:0.54 低於 0.9；今日漲幅 9.97% 過熱，避免追高 / 6614.TW 資拓宏宇：AI 分數 57 低於 58；風險報酬比 1:0.85 低於 0.9；今日漲幅 9.82% 過熱，避免追高 / 3285.TWO 微端：風險報酬比 1:0.84 低於 0.9；今日漲幅 9.9% 過熱，避免追高 / 3685.TWO 元創精密：推薦等級為 等待回檔；AI 動作為 等待；交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；風險報酬比 1:0.53 低於 0.9",
+      "id": "decision-1797031045908-2d2ea834cf5d2",
+      "createdAt": "2026-12-11T23:17:25.908Z",
+      "tradingDate": "2026-12-12"
+    },
+    {
+      "symbol": "2471.TW",
+      "name": "資通",
+      "decision": "續抱",
+      "reason": "停損線 66.58 元 不可下修。",
+      "finalScore": 53,
+      "tradeStyle": "暫不交易",
+      "automationAction": "等待",
+      "id": "decision-1797031030509-e3d86a98d014b",
+      "createdAt": "2026-12-11T23:17:10.509Z",
+      "tradingDate": "2026-12-12"
+    },
+    {
+      "symbol": "2453.TW",
+      "name": "凌群",
+      "decision": "賣出",
+      "reason": "現價跌破停損線 60.87 元",
+      "finalScore": 57,
+      "tradeStyle": "波段持有",
+      "automationAction": "小量試單",
+      "id": "decision-1797031030157-d49177a5f7839",
+      "createdAt": "2026-12-11T23:17:10.157Z",
+      "tradingDate": "2026-12-12"
+    },
+    {
+      "symbol": "2468.TW",
+      "name": "華經",
+      "decision": "續抱",
+      "reason": "收盤跌破 65.10 元 或跌破 MA20 後無法收回，應降低部位。",
+      "finalScore": 54,
+      "tradeStyle": "波段持有",
+      "automationAction": "小量試單",
+      "id": "decision-1797031029787-7d4bf5cc67cef",
+      "createdAt": "2026-12-11T23:17:09.787Z",
+      "tradingDate": "2026-12-12"
+    },
+    {
+      "symbol": "6446.TW",
+      "name": "藥華藥",
+      "decision": "續抱",
+      "reason": "收盤跌破 1180.89 元 或跌破 MA20 後無法收回，應降低部位。",
+      "finalScore": 52,
+      "tradeStyle": "波段持有",
+      "automationAction": "小量試單",
+      "id": "decision-1797031028976-40c27f90a5d83",
+      "createdAt": "2026-12-11T23:17:08.976Z",
+      "tradingDate": "2026-12-12"
+    },
     {
       "symbol": "CASH",
       "name": "資金控管",
@@ -13659,78 +13707,18 @@
       "id": "decision-1790332376672-f8b6dba7c9853",
       "createdAt": "2026-09-25T10:32:56.672Z",
       "tradingDate": "2026-09-25"
-    },
-    {
-      "symbol": "2610.TW",
-      "name": "華航",
-      "decision": "續抱",
-      "reason": "停損線 19.81 元 不下修，跌破代表交易假設失效。",
-      "finalScore": 46,
-      "tradeStyle": "暫不交易",
-      "automationAction": "等待",
-      "id": "decision-1790332376132-1341280a9ba57",
-      "createdAt": "2026-09-25T10:32:56.132Z",
-      "tradingDate": "2026-09-25"
-    },
-    {
-      "symbol": "CASH",
-      "name": "資金控管",
-      "decision": "暫停買入",
-      "reason": "已持有 4 檔，避免過度分散。",
-      "id": "decision-1790314629941-21d04f26c9536",
-      "createdAt": "2026-09-25T05:37:09.941Z",
-      "tradingDate": "2026-09-25"
-    },
-    {
-      "symbol": "6531.TW",
-      "name": "愛普*",
-      "decision": "部分賣出",
-      "reason": "AI 顯示減碼訊號：第一目標 1097.91 元 先賣 1/3 到 1/2，第二目標 1185.34 元 再分批。",
-      "finalScore": 57,
-      "tradeStyle": "波段持有",
-      "automationAction": "小量試單",
-      "id": "decision-1790314629941-5911c9306c269",
-      "createdAt": "2026-09-25T05:37:09.941Z",
-      "tradingDate": "2026-09-25"
-    },
-    {
-      "symbol": "3491.TWO",
-      "name": "昇達科",
-      "decision": "部分賣出",
-      "reason": "AI 顯示減碼訊號：第一目標 1713.79 元 先賣 1/3 到 1/2，第二目標 1846.11 元 再分批。",
-      "finalScore": 59,
-      "tradeStyle": "波段持有",
-      "automationAction": "小量試單",
-      "id": "decision-1790314629633-2a82cc38390a2",
-      "createdAt": "2026-09-25T05:37:09.633Z",
-      "tradingDate": "2026-09-25"
-    },
-    {
-      "symbol": "2069.TW",
-      "name": "運錩",
-      "decision": "部分賣出",
-      "reason": "AI 顯示減碼訊號：第一目標 28.42 元 先賣 1/3 到 1/2，第二目標 30.69 元 再分批。",
-      "finalScore": 63,
-      "tradeStyle": "波段持有",
-      "automationAction": "小量試單",
-      "id": "decision-1790314629262-8082c1897d927",
-      "createdAt": "2026-09-25T05:37:09.262Z",
-      "tradingDate": "2026-09-25"
-    },
-    {
-      "symbol": "2610.TW",
-      "name": "華航",
-      "decision": "續抱",
-      "reason": "停損線 19.81 元 不下修，跌破代表交易假設失效。",
-      "finalScore": 46,
-      "tradeStyle": "暫不交易",
-      "automationAction": "等待",
-      "id": "decision-1790314628935-900c8759a5f19",
-      "createdAt": "2026-09-25T05:37:08.935Z",
-      "tradingDate": "2026-09-25"
     }
   ],
   "equity": [
+    {
+      "id": "equity-1797031045908-2163ba9694096",
+      "createdAt": "2026-12-11T23:17:25.908Z",
+      "tradingDate": "2026-12-12",
+      "cash": 81504.7499999999,
+      "positionValue": 16877.6,
+      "totalEquity": 98382.34999999989,
+      "realizedPnl": -937.2500000000086
+    },
     {
       "id": "equity-1797004648220-0d069104ca4ef",
       "createdAt": "2026-12-11T15:57:28.220Z",
@@ -16061,17 +16049,8 @@
       "positionValue": 14636.2,
       "totalEquity": 97763.54999999994,
       "realizedPnl": -2249.8500000000045
-    },
-    {
-      "id": "equity-1786084909865-fc05870e8d72a",
-      "createdAt": "2026-08-07T06:41:49.865Z",
-      "tradingDate": "2026-08-07",
-      "cash": 82304.34999999995,
-      "positionValue": 15459.2,
-      "totalEquity": 97763.54999999994,
-      "realizedPnl": -2219.8500000000045
     }
   ],
-  "lastRunAt": "2026-12-11T15:57:07.159Z",
+  "lastRunAt": "2026-12-11T23:17:02.903Z",
   "strategyVersion": "risk-guard-v2-2026-08-13"
 }
