@@ -10,19 +10,19 @@
       "shares": 34,
       "entryPrice": 73.5,
       "entryAmount": 2499,
-      "stopLossPrice": 65.21,
-      "takeProfit1": 84.91,
-      "takeProfit2": 94.59,
+      "stopLossPrice": 64.82,
+      "takeProfit1": 83.2,
+      "takeProfit2": 93.52,
       "openedAt": "2026-12-10T14:56:40.227Z",
       "openedTradingDate": "2026-12-10",
       "tradeStyle": "波段持有",
       "automationAction": "小量試單",
       "positionSizePct": 20,
-      "lastPrice": 73.3,
-      "lastValue": 2492.2,
-      "unrealizedPnl": -6.800000000000097,
-      "unrealizedPnlPct": -0.2721088435374189,
-      "lastAnalysisAt": "2026-12-16T02:12:58.287Z"
+      "lastPrice": 70.7,
+      "lastValue": 2403.8,
+      "unrealizedPnl": -95.19999999999982,
+      "unrealizedPnlPct": -3.809523809523802,
+      "lastAnalysisAt": "2026-12-16T11:59:17.388Z"
     },
     {
       "id": "position-1796941676043-b63956b138ed8",
@@ -43,7 +43,7 @@
       "lastValue": 3232,
       "unrealizedPnl": 672,
       "unrealizedPnlPct": 26.25,
-      "lastAnalysisAt": "2026-12-16T02:12:59.331Z"
+      "lastAnalysisAt": "2026-12-16T11:59:18.833Z"
     },
     {
       "id": "position-1797297915307-3ca25f0132f81",
@@ -52,19 +52,19 @@
       "shares": 81,
       "entryPrice": 61.9,
       "entryAmount": 5013.9,
-      "stopLossPrice": 54.74,
-      "takeProfit1": 80.82,
-      "takeProfit2": 89.67,
+      "stopLossPrice": 54.42,
+      "takeProfit1": 77.9,
+      "takeProfit2": 86.75,
       "openedAt": "2026-12-15T01:25:15.307Z",
       "openedTradingDate": "2026-12-15",
-      "tradeStyle": "暫不交易",
-      "automationAction": "等待",
-      "positionSizePct": 0,
-      "lastPrice": 70.2,
-      "lastValue": 5686.2,
-      "unrealizedPnl": 672.3000000000003,
-      "unrealizedPnlPct": 13.408723747980622,
-      "lastAnalysisAt": "2026-12-16T02:12:59.807Z"
+      "tradeStyle": "波段持有",
+      "automationAction": "小量試單",
+      "positionSizePct": 20,
+      "lastPrice": 63.8,
+      "lastValue": 5167.8,
+      "unrealizedPnl": 153.90000000000055,
+      "unrealizedPnlPct": 3.0694668820678626,
+      "lastAnalysisAt": "2026-12-16T11:59:19.186Z"
     },
     {
       "id": "position-1797387202103-00e6da67a5a69",
@@ -73,22 +73,37 @@
       "shares": 225,
       "entryPrice": 44.3,
       "entryAmount": 9967.5,
-      "stopLossPrice": 41.21,
-      "takeProfit1": 47.26,
-      "takeProfit2": 49.72,
+      "stopLossPrice": 41.2,
+      "takeProfit1": 46.96,
+      "takeProfit2": 49.42,
       "openedAt": "2026-12-16T02:13:22.103Z",
       "openedTradingDate": "2026-12-16",
       "tradeStyle": "短進短出",
       "automationAction": "小量試單",
       "positionSizePct": 12,
-      "lastPrice": 44.3,
-      "lastValue": 9967.5,
-      "unrealizedPnl": 0,
-      "unrealizedPnlPct": 0,
-      "lastAnalysisAt": "2026-12-16T02:13:22.103Z"
+      "lastPrice": 44,
+      "lastValue": 9900,
+      "unrealizedPnl": -67.5,
+      "unrealizedPnlPct": -0.6772009029345373,
+      "lastAnalysisAt": "2026-12-16T11:59:19.540Z"
     }
   ],
   "trades": [
+    {
+      "side": "BLOCKED_SELL",
+      "symbol": "2851.TW",
+      "name": "中再保",
+      "price": 44,
+      "shares": 0,
+      "amount": 0,
+      "cashAfter": 80139.1999999999,
+      "reason": "禁止當沖：AI 顯示減碼訊號：短線目標先看 46.96 元；若隔日開高無量，先減碼。。今天買進的股票不可今天賣出，延到下一個交易日再檢查。",
+      "source": "github-actions-real-time-analysis",
+      "positionId": "position-1797387202103-00e6da67a5a69",
+      "id": "trade-1797422359540-24b8c3087a64c",
+      "createdAt": "2026-12-16T11:59:19.540Z",
+      "tradingDate": "2026-12-16"
+    },
     {
       "side": "BUY",
       "symbol": "2851.TW",
@@ -8308,24 +8323,66 @@
       "id": "trade-1785902017016-870729e93012",
       "createdAt": "2026-08-05T03:53:37.016Z",
       "tradingDate": "2026-08-05"
-    },
-    {
-      "side": "PARTIAL_SELL",
-      "symbol": "4127.TWO",
-      "name": "天良",
-      "price": 84.9,
-      "shares": 12,
-      "amount": 1018.8000000000001,
-      "cashAfter": 83548.14999999997,
-      "reason": "AI 顯示減碼訊號：第一目標 94.03 元 先賣 1/3 到 1/2，第二目標 101.64 元 再分批。",
-      "source": "github-actions-real-time-analysis",
-      "positionId": "position-1784882384944-5c1a1e232ec4f",
-      "id": "trade-1785902015997-f839420fdf96a",
-      "createdAt": "2026-08-05T03:53:35.997Z",
-      "tradingDate": "2026-08-05"
     }
   ],
   "decisions": [
+    {
+      "symbol": "CASH",
+      "name": "資金控管",
+      "decision": "暫停買入",
+      "reason": "已持有 4 檔，避免過度分散。",
+      "id": "decision-1797422359541-807229692109b",
+      "createdAt": "2026-12-16T11:59:19.541Z",
+      "tradingDate": "2026-12-16"
+    },
+    {
+      "symbol": "2851.TW",
+      "name": "中再保",
+      "decision": "禁止當沖，暫不賣",
+      "reason": "AI 顯示減碼訊號：短線目標先看 46.96 元；若隔日開高無量，先減碼。",
+      "finalScore": 58,
+      "tradeStyle": "短進短出",
+      "automationAction": "小量試單",
+      "id": "decision-1797422359540-105a74cb3fab4",
+      "createdAt": "2026-12-16T11:59:19.540Z",
+      "tradingDate": "2026-12-16"
+    },
+    {
+      "symbol": "6697.TWO",
+      "name": "東捷資訊",
+      "decision": "續抱",
+      "reason": "今日已執行過一次減碼，避免 GitHub Actions 盤中重複賣一半。",
+      "finalScore": 60,
+      "tradeStyle": "波段持有",
+      "automationAction": "小量試單",
+      "id": "decision-1797422359186-517d588de0c87",
+      "createdAt": "2026-12-16T11:59:19.186Z",
+      "tradingDate": "2026-12-16"
+    },
+    {
+      "symbol": "2471.TW",
+      "name": "資通",
+      "decision": "續抱",
+      "reason": "今日已執行過一次減碼，避免 GitHub Actions 盤中重複賣一半。",
+      "finalScore": 59,
+      "tradeStyle": "短進短出",
+      "automationAction": "等待",
+      "id": "decision-1797422358833-f1f8f9b147cf9",
+      "createdAt": "2026-12-16T11:59:18.833Z",
+      "tradingDate": "2026-12-16"
+    },
+    {
+      "symbol": "2468.TW",
+      "name": "華經",
+      "decision": "續抱",
+      "reason": "收盤跌破 64.82 元 或跌破 MA20 後無法收回，應降低部位。",
+      "finalScore": 52,
+      "tradeStyle": "波段持有",
+      "automationAction": "小量試單",
+      "id": "decision-1797422357388-e675cef963e0e",
+      "createdAt": "2026-12-16T11:59:17.388Z",
+      "tradingDate": "2026-12-16"
+    },
     {
       "symbol": "2851.TW",
       "name": "中再保",
@@ -13689,66 +13746,18 @@
       "id": "decision-1790685832034-b3f51471fbcf3",
       "createdAt": "2026-09-29T12:43:52.034Z",
       "tradingDate": "2026-09-29"
-    },
-    {
-      "symbol": "1303.TW",
-      "name": "南亞",
-      "decision": "買進",
-      "reason": "突破量能需維持 1.2 倍以上；若無量，等回測 233.99 元。",
-      "finalScore": 58,
-      "tradeStyle": "波段持有",
-      "automationAction": "小量試單",
-      "id": "decision-1790663208427-75c7597630757",
-      "createdAt": "2026-09-29T06:26:48.427Z",
-      "tradingDate": "2026-09-29"
-    },
-    {
-      "symbol": "RISK-GATE",
-      "name": "自動交易風控",
-      "decision": "過濾候選",
-      "reason": "6933.TW AMAX-KY：交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；風險報酬比 1:0.71 低於 0.9 / 8150.TW 南茂：交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；風險報酬比 1:0.79 低於 0.9；今日跌幅 -6.7% 偏弱，避免接刀 / 3324.TWO 雙鴻：風險報酬比 1:0.76 低於 0.9；今日跌幅 -4.68% 偏弱，避免接刀 / 3026.TW 禾伸堂：AI 分數 57 低於 58 / 5230.TWO 雷笛克光學：推薦等級為 等待回檔；AI 動作為 等待；交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；風險報酬比 1:0.61 低於 0.9；今日跌幅 -4.94% 偏弱，避免接刀",
-      "id": "decision-1790663208427-656816b335ae5",
-      "createdAt": "2026-09-29T06:26:48.427Z",
-      "tradingDate": "2026-09-29"
-    },
-    {
-      "symbol": "3354.TWO",
-      "name": "3354.TWO",
-      "decision": "部分賣出",
-      "reason": "AI 顯示減碼訊號：第一目標 33.04 元 先賣 1/3 到 1/2，第二目標 36.19 元 再分批。",
-      "finalScore": 55,
-      "tradeStyle": "波段持有",
-      "automationAction": "小量試單",
-      "id": "decision-1790663131439-7aeef00f6ad9f",
-      "createdAt": "2026-09-29T06:25:31.439Z",
-      "tradingDate": "2026-09-29"
-    },
-    {
-      "symbol": "6770.TW",
-      "name": "力積電",
-      "decision": "部分賣出",
-      "reason": "AI 顯示減碼訊號：第一目標 77.47 元 先賣 1/3 到 1/2，第二目標 81.78 元 再分批。",
-      "finalScore": 56,
-      "tradeStyle": "波段持有",
-      "automationAction": "小量試單",
-      "id": "decision-1790663131046-3b478dbb2cae4",
-      "createdAt": "2026-09-29T06:25:31.046Z",
-      "tradingDate": "2026-09-29"
-    },
-    {
-      "symbol": "2610.TW",
-      "name": "華航",
-      "decision": "部分賣出",
-      "reason": "AI 顯示減碼訊號：跌破 19.79 元 代表判斷錯誤；若已持有，優先降低風險。",
-      "finalScore": 44,
-      "tradeStyle": "暫不交易",
-      "automationAction": "減碼",
-      "id": "decision-1790663129709-63ee976605784",
-      "createdAt": "2026-09-29T06:25:29.709Z",
-      "tradingDate": "2026-09-29"
     }
   ],
   "equity": [
+    {
+      "id": "equity-1797422359541-b19da4436b63a",
+      "createdAt": "2026-12-16T11:59:19.541Z",
+      "tradingDate": "2026-12-16",
+      "cash": 80139.1999999999,
+      "positionValue": 20703.6,
+      "totalEquity": 100842.7999999999,
+      "realizedPnl": 179.59999999999127
+    },
     {
       "id": "equity-1797387202103-baf4b176c3f31",
       "createdAt": "2026-12-16T02:13:22.103Z",
@@ -16079,17 +16088,8 @@
       "positionValue": 13649.7,
       "totalEquity": 96328.24999999993,
       "realizedPnl": -2833.150000000004
-    },
-    {
-      "id": "equity-1786348805657-18d0a2e03761b",
-      "createdAt": "2026-08-10T08:00:05.657Z",
-      "tradingDate": "2026-08-10",
-      "cash": 69713.94999999994,
-      "positionValue": 28369.4,
-      "totalEquity": 98083.34999999995,
-      "realizedPnl": -2034.9500000000046
     }
   ],
-  "lastRunAt": "2026-12-16T02:12:36.011Z",
+  "lastRunAt": "2026-12-16T11:58:53.973Z",
   "strategyVersion": "risk-guard-v2-2026-08-13"
 }
