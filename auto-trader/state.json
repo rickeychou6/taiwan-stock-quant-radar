@@ -1,31 +1,64 @@
 {
   "initialCapital": 100000,
-  "cash": 95780.14999999989,
-  "realizedPnl": 710.1499999999917,
+  "cash": 90125.39999999989,
+  "realizedPnl": 115.64999999999168,
   "positions": [
     {
-      "id": "position-1797490015894-784c5f611e847",
-      "symbol": "3715.TW",
-      "name": "定穎投控",
-      "shares": 29,
-      "entryPrice": 170,
-      "entryAmount": 4930,
-      "stopLossPrice": 141.43,
-      "takeProfit1": 190.71,
-      "takeProfit2": 215.89,
-      "openedAt": "2026-12-17T06:46:55.894Z",
-      "openedTradingDate": "2026-12-17",
-      "tradeStyle": "暫不交易",
-      "automationAction": "等待",
-      "positionSizePct": 0,
-      "lastPrice": 160.5,
-      "lastValue": 4654.5,
-      "unrealizedPnl": -275.5,
-      "unrealizedPnlPct": -5.588235294117648,
-      "lastAnalysisAt": "2026-12-18T12:31:46.480Z"
+      "id": "position-1797923501151-996f7066fe86f",
+      "symbol": "2501.TW",
+      "name": "國建",
+      "shares": 445,
+      "entryPrice": 22.45,
+      "entryAmount": 9990.25,
+      "stopLossPrice": 21.26,
+      "takeProfit1": 23.84,
+      "takeProfit2": 25,
+      "openedAt": "2026-12-22T07:11:41.151Z",
+      "openedTradingDate": "2026-12-22",
+      "tradeStyle": "波段持有",
+      "automationAction": "小量試單",
+      "positionSizePct": 20,
+      "lastPrice": 22.45,
+      "lastValue": 9990.25,
+      "unrealizedPnl": 0,
+      "unrealizedPnlPct": 0,
+      "lastAnalysisAt": "2026-12-22T07:11:41.151Z"
     }
   ],
   "trades": [
+    {
+      "side": "BUY",
+      "symbol": "2501.TW",
+      "name": "國建",
+      "price": 22.45,
+      "shares": 445,
+      "amount": 9990.25,
+      "cashAfter": 90125.39999999989,
+      "reason": "可小量試單，波段持有/支撐低接，AI 動作 小量試單，3-5 天上漲機率 56%，風控版 risk-guard-v2-2026-08-13。",
+      "source": "TWSE/TPEX 官方全市場日行情，先全市場初選，再完整分析前 48 檔",
+      "positionId": "position-1797923501151-996f7066fe86f",
+      "id": "trade-1797923501151-1c4c0f8ce462f",
+      "createdAt": "2026-12-22T07:11:41.151Z",
+      "tradingDate": "2026-12-22"
+    },
+    {
+      "side": "SELL",
+      "symbol": "3715.TW",
+      "name": "定穎投控",
+      "price": 149.5,
+      "shares": 29,
+      "amount": 4335.5,
+      "costBasis": 4930,
+      "realizedPnl": -594.5,
+      "realizedPnlPct": -12.058823529411764,
+      "cashAfter": 100115.64999999989,
+      "reason": "現價跌破停損線 158.95 元",
+      "source": "github-actions-real-time-analysis",
+      "positionId": "position-1797490015894-784c5f611e847",
+      "id": "trade-1797923495208-7c1d0c71e1b7c",
+      "createdAt": "2026-12-22T07:11:35.208Z",
+      "tradingDate": "2026-12-22"
+    },
     {
       "side": "SELL",
       "symbol": "2851.TW",
@@ -8257,39 +8290,42 @@
       "id": "trade-1786074214428-e7fc0a99dbab9",
       "createdAt": "2026-08-07T03:43:34.428Z",
       "tradingDate": "2026-08-07"
-    },
-    {
-      "side": "PARTIAL_SELL",
-      "symbol": "2887.TW",
-      "name": "台新新光金",
-      "price": 35.05,
-      "shares": 1,
-      "amount": 35.05,
-      "cashAfter": 81548.84999999995,
-      "reason": "AI 顯示減碼訊號：第一目標 37.38 元 先賣 1/3 到 1/2，第二目標 39.24 元 再分批。",
-      "source": "github-actions-real-time-analysis",
-      "positionId": "position-1785489265233-a76a90ea2adfc",
-      "id": "trade-1786074213808-26e7ce4fa6239",
-      "createdAt": "2026-08-07T03:43:33.808Z",
-      "tradingDate": "2026-08-07"
-    },
-    {
-      "side": "BUY",
-      "symbol": "3189.TW",
-      "name": "景碩",
-      "price": 853,
-      "shares": 17,
-      "amount": 14501,
-      "cashAfter": 81513.79999999994,
-      "reason": "可小量試單，波段持有/趨勢續抱，AI 動作 小量試單，3-5 天上漲機率 66%。",
-      "source": "TWSE/TPEX 官方全市場日行情，先全市場初選，再完整分析前 32 檔，隔日與 3-5 天上漲候選",
-      "positionId": "position-1786006249392-908ff45bb6bdd",
-      "id": "trade-1786006249392-0ff8888b7ebff",
-      "createdAt": "2026-08-06T08:50:49.392Z",
-      "tradingDate": "2026-08-06"
     }
   ],
   "decisions": [
+    {
+      "symbol": "2501.TW",
+      "name": "國建",
+      "decision": "買進",
+      "reason": "靠近支撐 21.77 元 可分批，不追高。",
+      "finalScore": 62,
+      "tradeStyle": "波段持有",
+      "automationAction": "小量試單",
+      "id": "decision-1797923501151-52fc11afbe59a",
+      "createdAt": "2026-12-22T07:11:41.151Z",
+      "tradingDate": "2026-12-22"
+    },
+    {
+      "symbol": "RISK-GATE",
+      "name": "自動交易風控",
+      "decision": "過濾候選",
+      "reason": "2618.TW 長榮航：推薦等級為 接近買點；AI 動作為 續抱 / 6614.TW 資拓宏宇：推薦等級為 等待回檔；AI 動作為 等待；交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；風險報酬比 1:0.43 低於 0.9 / 6163.TWO 華電網：交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確 / 2451.TW 創見：推薦等級為 等待回檔；AI 動作為 等待；交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；風險報酬比 1:0.47 低於 0.9 / 9933.TW 中鼎：AI 分數 53 低於 58；3-5 天上漲機率 54% 低於 56%",
+      "id": "decision-1797923501151-435123ac1a41c",
+      "createdAt": "2026-12-22T07:11:41.151Z",
+      "tradingDate": "2026-12-22"
+    },
+    {
+      "symbol": "3715.TW",
+      "name": "定穎投控",
+      "decision": "賣出",
+      "reason": "現價跌破停損線 158.95 元",
+      "finalScore": 40,
+      "tradeStyle": "暫不交易",
+      "automationAction": "減碼",
+      "id": "decision-1797923495209-e94145aa0e80b",
+      "createdAt": "2026-12-22T07:11:35.209Z",
+      "tradingDate": "2026-12-22"
+    },
     {
       "symbol": "MARKET",
       "name": "全市場",
@@ -13680,36 +13716,18 @@
       "id": "decision-1791210444397-69354ba554357",
       "createdAt": "2026-10-05T14:27:24.397Z",
       "tradingDate": "2026-10-05"
-    },
-    {
-      "symbol": "MARKET",
-      "name": "全市場",
-      "decision": "沒有買入",
-      "reason": "全市場推薦清單沒有同時符合買入候選/可小量試單、AI 可開倉/小量試單與禁當沖限制。",
-      "id": "decision-1791181572989-e35320be0974a",
-      "createdAt": "2026-10-05T06:26:12.989Z",
-      "tradingDate": "2026-10-05"
-    },
-    {
-      "symbol": "RISK-GATE",
-      "name": "自動交易風控",
-      "decision": "過濾候選",
-      "reason": "3576.TW 聯合再生：風險報酬比 1:0.85 低於 0.9 / 1326.TW 台化：推薦等級為 接近買點；AI 動作為 續抱 / 6770.TW 力積電：推薦等級為 等待回檔；AI 動作為 續抱 / 5351.TWO 鈺創：AI 分數 56 低於 58 / 6531.TW 愛普*：風險報酬比 1:0.82 低於 0.9",
-      "id": "decision-1791181572989-70161e0635ca6",
-      "createdAt": "2026-10-05T06:26:12.989Z",
-      "tradingDate": "2026-10-05"
-    },
-    {
-      "symbol": "MARKET",
-      "name": "全市場",
-      "decision": "沒有買入",
-      "reason": "全市場推薦清單沒有同時符合買入候選/可小量試單、AI 可開倉/小量試單與禁當沖限制。",
-      "id": "decision-1790943865055-ba3cfbfae05c9",
-      "createdAt": "2026-10-02T12:24:25.055Z",
-      "tradingDate": "2026-10-02"
     }
   ],
   "equity": [
+    {
+      "id": "equity-1797923501151-cab0bd080108c",
+      "createdAt": "2026-12-22T07:11:41.151Z",
+      "tradingDate": "2026-12-22",
+      "cash": 90125.39999999989,
+      "positionValue": 9990.25,
+      "totalEquity": 100115.64999999989,
+      "realizedPnl": 115.64999999999168
+    },
     {
       "id": "equity-1797865183696-ceb0f88f0703f",
       "createdAt": "2026-12-21T14:59:43.696Z",
@@ -16040,17 +16058,8 @@
       "positionValue": 12578.7,
       "totalEquity": 96370.3499999999,
       "realizedPnl": -3311.1500000000046
-    },
-    {
-      "id": "equity-1786516905466-87794dd77a5df",
-      "createdAt": "2026-08-12T06:41:45.466Z",
-      "tradingDate": "2026-08-12",
-      "cash": 83378.24999999991,
-      "positionValue": 12992.1,
-      "totalEquity": 96370.34999999992,
-      "realizedPnl": -3323.7500000000045
     }
   ],
-  "lastRunAt": "2026-12-21T14:57:39.958Z",
+  "lastRunAt": "2026-12-22T07:11:13.114Z",
   "strategyVersion": "risk-guard-v2-2026-08-13"
 }
