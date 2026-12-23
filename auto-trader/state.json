@@ -1,31 +1,49 @@
 {
   "initialCapital": 100000,
-  "cash": 90125.39999999989,
-  "realizedPnl": 115.64999999999168,
+  "cash": 95098.1999999999,
+  "realizedPnl": 104.54999999999131,
   "positions": [
     {
       "id": "position-1797923501151-996f7066fe86f",
       "symbol": "2501.TW",
       "name": "國建",
-      "shares": 445,
+      "shares": 223,
       "entryPrice": 22.45,
-      "entryAmount": 9990.25,
-      "stopLossPrice": 21.26,
-      "takeProfit1": 23.84,
-      "takeProfit2": 25,
+      "entryAmount": 5006.349999999999,
+      "stopLossPrice": 21.34,
+      "takeProfit1": 23.8,
+      "takeProfit2": 24.97,
       "openedAt": "2026-12-22T07:11:41.151Z",
       "openedTradingDate": "2026-12-22",
       "tradeStyle": "波段持有",
       "automationAction": "小量試單",
       "positionSizePct": 20,
-      "lastPrice": 22.45,
-      "lastValue": 9990.25,
-      "unrealizedPnl": 0,
-      "unrealizedPnlPct": 0,
-      "lastAnalysisAt": "2026-12-22T07:11:41.151Z"
+      "lastPrice": 22.4,
+      "lastValue": 4995.2,
+      "unrealizedPnl": -11.150000000000158,
+      "unrealizedPnlPct": -0.22271714922049313,
+      "lastAnalysisAt": "2026-12-23T06:46:13.215Z"
     }
   ],
   "trades": [
+    {
+      "side": "PARTIAL_SELL",
+      "symbol": "2501.TW",
+      "name": "國建",
+      "price": 22.4,
+      "shares": 222,
+      "amount": 4972.799999999999,
+      "costBasis": 4983.9,
+      "realizedPnl": -11.100000000000364,
+      "realizedPnlPct": -0.2227171492204973,
+      "cashAfter": 95098.1999999999,
+      "reason": "AI 顯示減碼訊號：第一目標 23.80 元 先賣 1/3 到 1/2，第二目標 24.97 元 再分批。",
+      "source": "github-actions-real-time-analysis",
+      "positionId": "position-1797923501151-996f7066fe86f",
+      "id": "trade-1798008373215-f3163c9e8ba6d",
+      "createdAt": "2026-12-23T06:46:13.215Z",
+      "tradingDate": "2026-12-23"
+    },
     {
       "side": "BUY",
       "symbol": "2501.TW",
@@ -8275,24 +8293,39 @@
       "id": "trade-1786074214889-e9ff85994d5d9",
       "createdAt": "2026-08-07T03:43:34.889Z",
       "tradingDate": "2026-08-07"
-    },
-    {
-      "side": "PARTIAL_SELL",
-      "symbol": "2344.TW",
-      "name": "華邦電",
-      "price": 161.5,
-      "shares": 5,
-      "amount": 807.5,
-      "cashAfter": 82356.34999999995,
-      "reason": "AI 顯示減碼訊號：短線目標先看 186.91 元；若隔日開高無量，先減碼。",
-      "source": "github-actions-real-time-analysis",
-      "positionId": "position-1785824837537-c98792356d8e5",
-      "id": "trade-1786074214428-e7fc0a99dbab9",
-      "createdAt": "2026-08-07T03:43:34.428Z",
-      "tradingDate": "2026-08-07"
     }
   ],
   "decisions": [
+    {
+      "symbol": "MARKET",
+      "name": "全市場",
+      "decision": "沒有買入",
+      "reason": "全市場推薦清單沒有同時符合買入候選/可小量試單、AI 可開倉/小量試單與禁當沖限制。",
+      "id": "decision-1798008429827-524cbda989519",
+      "createdAt": "2026-12-23T06:47:09.827Z",
+      "tradingDate": "2026-12-23"
+    },
+    {
+      "symbol": "RISK-GATE",
+      "name": "自動交易風控",
+      "decision": "過濾候選",
+      "reason": "2316.TW 楠梓電：交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確 / 7750.TW 新代：風險報酬比 1:0.79 低於 0.9；今日跌幅 -9.78% 偏弱，避免接刀 / 3023.TW 信邦：交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；風險報酬比 1:0.72 低於 0.9 / 4583.TW 台灣精銳：AI 分數 57 低於 58；3-5 天上漲機率 54% 低於 56%；今日跌幅 -10% 偏弱，避免接刀 / 2332.TW 友訊：交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；風險報酬比 1:0.81 低於 0.9",
+      "id": "decision-1798008429827-b03506eb3c109",
+      "createdAt": "2026-12-23T06:47:09.827Z",
+      "tradingDate": "2026-12-23"
+    },
+    {
+      "symbol": "2501.TW",
+      "name": "國建",
+      "decision": "部分賣出",
+      "reason": "AI 顯示減碼訊號：第一目標 23.80 元 先賣 1/3 到 1/2，第二目標 24.97 元 再分批。",
+      "finalScore": 65,
+      "tradeStyle": "波段持有",
+      "automationAction": "小量試單",
+      "id": "decision-1798008373215-36bd50e01fb12",
+      "createdAt": "2026-12-23T06:46:13.215Z",
+      "tradingDate": "2026-12-23"
+    },
     {
       "symbol": "MARKET",
       "name": "全市場",
@@ -13683,42 +13716,18 @@
       "id": "decision-1791355369552-bc69be7400ebe",
       "createdAt": "2026-10-07T06:42:49.552Z",
       "tradingDate": "2026-10-07"
-    },
-    {
-      "symbol": "2360.TW",
-      "name": "致茂",
-      "decision": "部分賣出",
-      "reason": "AI 顯示減碼訊號：第一目標 2662.93 元 先賣 1/3 到 1/2，第二目標 2882.04 元 再分批。",
-      "finalScore": 60,
-      "tradeStyle": "波段持有",
-      "automationAction": "小量試單",
-      "id": "decision-1791355351278-caded0e72b94d",
-      "createdAt": "2026-10-07T06:42:31.278Z",
-      "tradingDate": "2026-10-07"
-    },
-    {
-      "symbol": "2360.TW",
-      "name": "致茂",
-      "decision": "買進",
-      "reason": "突破量能需維持 1.2 倍以上；若無量，等回測 2249.57 元。",
-      "finalScore": 60,
-      "tradeStyle": "波段持有",
-      "automationAction": "小量試單",
-      "id": "decision-1791292497035-cbd8788567688",
-      "createdAt": "2026-10-06T13:14:57.035Z",
-      "tradingDate": "2026-10-06"
-    },
-    {
-      "symbol": "RISK-GATE",
-      "name": "自動交易風控",
-      "decision": "過濾候選",
-      "reason": "2301.TW 光寶科：推薦等級為 等待回檔；AI 動作為 續抱 / 2454.TW 聯發科：AI 分數 55 低於 58；今日跌幅 -4.74% 偏弱，避免接刀 / 3406.TW 玉晶光：3-5 天上漲機率 54% 低於 56% / 2413.TW 環科：風險報酬比 1:0.89 低於 0.9 / 2302.TW 麗正：AI 分數 57 低於 58；今日跌幅 -6.92% 偏弱，避免接刀",
-      "id": "decision-1791292497035-225ea1d38893d",
-      "createdAt": "2026-10-06T13:14:57.035Z",
-      "tradingDate": "2026-10-06"
     }
   ],
   "equity": [
+    {
+      "id": "equity-1798008429827-167d27e809db",
+      "createdAt": "2026-12-23T06:47:09.827Z",
+      "tradingDate": "2026-12-23",
+      "cash": 95098.1999999999,
+      "positionValue": 4995.2,
+      "totalEquity": 100093.39999999989,
+      "realizedPnl": 104.54999999999131
+    },
     {
       "id": "equity-1797947637000-d6c0c42874e35",
       "createdAt": "2026-12-22T13:53:57.000Z",
@@ -16049,17 +16058,8 @@
       "positionValue": 3831,
       "totalEquity": 97535.1499999999,
       "realizedPnl": -2660.8500000000045
-    },
-    {
-      "id": "equity-1786591379276-fd24359663c1",
-      "createdAt": "2026-08-13T03:22:59.276Z",
-      "tradingDate": "2026-08-13",
-      "cash": 90177.74999999991,
-      "positionValue": 7354.9,
-      "totalEquity": 97532.6499999999,
-      "realizedPnl": -2892.6500000000046
     }
   ],
-  "lastRunAt": "2026-12-22T13:51:56.829Z",
+  "lastRunAt": "2026-12-23T06:46:00.769Z",
   "strategyVersion": "risk-guard-v2-2026-08-13"
 }
