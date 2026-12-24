@@ -1,29 +1,8 @@
 {
   "initialCapital": 100000,
-  "cash": 87697.2499999999,
-  "realizedPnl": 115.64999999999168,
+  "cash": 90222.8499999999,
+  "realizedPnl": 126.8499999999915,
   "positions": [
-    {
-      "id": "position-1797923501151-996f7066fe86f",
-      "symbol": "2501.TW",
-      "name": "國建",
-      "shares": 112,
-      "entryPrice": 22.45,
-      "entryAmount": 2514.4,
-      "stopLossPrice": 21.39,
-      "takeProfit1": 24.01,
-      "takeProfit2": 25.23,
-      "openedAt": "2026-12-22T07:11:41.151Z",
-      "openedTradingDate": "2026-12-22",
-      "tradeStyle": "波段持有",
-      "automationAction": "小量試單",
-      "positionSizePct": 20,
-      "lastPrice": 22.55,
-      "lastValue": 2525.6,
-      "unrealizedPnl": 11.20000000000016,
-      "unrealizedPnlPct": 0.44543429844098625,
-      "lastAnalysisAt": "2026-12-24T06:55:01.146Z"
-    },
     {
       "id": "position-1798095316866-2f5c556a1965b",
       "symbol": "3023.TW",
@@ -43,10 +22,43 @@
       "lastValue": 9904,
       "unrealizedPnl": 0,
       "unrealizedPnlPct": 0,
-      "lastAnalysisAt": "2026-12-24T06:55:16.866Z"
+      "lastAnalysisAt": "2026-12-24T13:41:51.728Z"
     }
   ],
   "trades": [
+    {
+      "side": "BLOCKED_SELL",
+      "symbol": "3023.TW",
+      "name": "信邦",
+      "price": 309.5,
+      "shares": 0,
+      "amount": 0,
+      "cashAfter": 90222.8499999999,
+      "reason": "禁止當沖：AI 顯示減碼訊號：第一目標 342.16 元 先賣 1/3 到 1/2，第二目標 369.37 元 再分批。。今天買進的股票不可今天賣出，延到下一個交易日再檢查。",
+      "source": "github-actions-real-time-analysis",
+      "positionId": "position-1798095316866-2f5c556a1965b",
+      "id": "trade-1798119711728-773f292a469a1",
+      "createdAt": "2026-12-24T13:41:51.728Z",
+      "tradingDate": "2026-12-24"
+    },
+    {
+      "side": "SELL",
+      "symbol": "2501.TW",
+      "name": "國建",
+      "price": 22.55,
+      "shares": 112,
+      "amount": 2525.6,
+      "costBasis": 2514.4,
+      "realizedPnl": 11.199999999999818,
+      "realizedPnlPct": 0.4454342984409727,
+      "cashAfter": 90222.8499999999,
+      "reason": "剩餘部位低於 3,000 元，不再零碎減碼，直接結束交易。",
+      "source": "github-actions-real-time-analysis",
+      "positionId": "position-1797923501151-996f7066fe86f",
+      "id": "trade-1798119710868-7bc9e9c1574bf",
+      "createdAt": "2026-12-24T13:41:50.868Z",
+      "tradingDate": "2026-12-24"
+    },
     {
       "side": "BUY",
       "symbol": "3023.TW",
@@ -8287,39 +8299,51 @@
       "id": "trade-1786080193060-ff242bf7ac76c",
       "createdAt": "2026-08-07T05:23:13.060Z",
       "tradingDate": "2026-08-07"
-    },
-    {
-      "side": "PARTIAL_SELL",
-      "symbol": "3189.TW",
-      "name": "景碩",
-      "price": 822,
-      "shares": 4,
-      "amount": 3288,
-      "cashAfter": 80658.34999999995,
-      "reason": "AI 顯示減碼訊號：第一目標 939.90 元 先賣 1/3 到 1/2，第二目標 1038.15 元 再分批。",
-      "source": "github-actions-real-time-analysis",
-      "positionId": "position-1786006249392-908ff45bb6bdd",
-      "id": "trade-1786080192684-fa0e51d48abd8",
-      "createdAt": "2026-08-07T05:23:12.684Z",
-      "tradingDate": "2026-08-07"
-    },
-    {
-      "side": "PARTIAL_SELL",
-      "symbol": "2344.TW",
-      "name": "華邦電",
-      "price": 164,
-      "shares": 2,
-      "amount": 328,
-      "cashAfter": 77370.34999999995,
-      "reason": "AI 顯示減碼訊號：短線目標先看 187.21 元；若隔日開高無量，先減碼。",
-      "source": "github-actions-real-time-analysis",
-      "positionId": "position-1785824837537-c98792356d8e5",
-      "id": "trade-1786080192279-9768a3cef1372",
-      "createdAt": "2026-08-07T05:23:12.279Z",
-      "tradingDate": "2026-08-07"
     }
   ],
   "decisions": [
+    {
+      "symbol": "MARKET",
+      "name": "全市場",
+      "decision": "沒有買入",
+      "reason": "全市場推薦清單沒有同時符合買入候選/可小量試單、AI 可開倉/小量試單與禁當沖限制。",
+      "id": "decision-1798119729442-76845af9e5543",
+      "createdAt": "2026-12-24T13:42:09.442Z",
+      "tradingDate": "2026-12-24"
+    },
+    {
+      "symbol": "RISK-GATE",
+      "name": "自動交易風控",
+      "decision": "過濾候選",
+      "reason": "2851.TW 中再保：交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；風險報酬比 1:0.74 低於 0.9 / 6467.TW 泰合：交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確 / 3379.TWO 彬台：交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；3-5 天上漲機率 48% 低於 56%；今日漲幅 9.98% 過熱，避免追高 / 4534.TWO 慶騰：推薦等級為 等待回檔；AI 動作為 等待；風險報酬比 1:0.49 低於 0.9；今日漲幅 9.88% 過熱，避免追高 / 2548.TW 華固：推薦等級為 等待回檔；AI 動作為 等待；交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；風險報酬比 1:0.41 低於 0.9",
+      "id": "decision-1798119729442-7956c2fa93bdf",
+      "createdAt": "2026-12-24T13:42:09.442Z",
+      "tradingDate": "2026-12-24"
+    },
+    {
+      "symbol": "3023.TW",
+      "name": "信邦",
+      "decision": "禁止當沖，暫不賣",
+      "reason": "AI 顯示減碼訊號：第一目標 342.16 元 先賣 1/3 到 1/2，第二目標 369.37 元 再分批。",
+      "finalScore": 65,
+      "tradeStyle": "波段持有",
+      "automationAction": "小量試單",
+      "id": "decision-1798119711728-7320373b952b6",
+      "createdAt": "2026-12-24T13:41:51.728Z",
+      "tradingDate": "2026-12-24"
+    },
+    {
+      "symbol": "2501.TW",
+      "name": "國建",
+      "decision": "賣出",
+      "reason": "剩餘部位低於 3,000 元，不再零碎減碼，直接結束交易。",
+      "finalScore": 65,
+      "tradeStyle": "波段持有",
+      "automationAction": "小量試單",
+      "id": "decision-1798119710868-99d5fcc9023ed",
+      "createdAt": "2026-12-24T13:41:50.868Z",
+      "tradingDate": "2026-12-24"
+    },
     {
       "symbol": "3023.TW",
       "name": "信邦",
@@ -13692,54 +13716,18 @@
       "id": "decision-1791442297435-854fb179f8c85",
       "createdAt": "2026-10-08T06:51:37.435Z",
       "tradingDate": "2026-10-08"
-    },
-    {
-      "symbol": "6147.TWO",
-      "name": "頎邦",
-      "decision": "買進",
-      "reason": "突破量能需維持 1.2 倍以上；若無量，等回測 211.99 元。",
-      "finalScore": 60,
-      "tradeStyle": "波段持有",
-      "automationAction": "小量試單",
-      "id": "decision-1791442297435-3a88ff40a55ab",
-      "createdAt": "2026-10-08T06:51:37.435Z",
-      "tradingDate": "2026-10-08"
-    },
-    {
-      "symbol": "2409.TW",
-      "name": "友達",
-      "decision": "買進",
-      "reason": "突破量能需維持 1.2 倍以上；若無量，等回測 34.89 元。",
-      "finalScore": 58,
-      "tradeStyle": "波段持有",
-      "automationAction": "小量試單",
-      "id": "decision-1791442297435-f97b2dac916bc",
-      "createdAt": "2026-10-08T06:51:37.435Z",
-      "tradingDate": "2026-10-08"
-    },
-    {
-      "symbol": "RISK-GATE",
-      "name": "自動交易風控",
-      "decision": "過濾候選",
-      "reason": "1802.TW 台玻：風險報酬比 1:0.76 低於 0.9 / 3481.TW 群創：AI 分數 54 低於 58 / 3081.TWO 聯亞：今日跌幅 -5.73% 偏弱，避免接刀 / 5475.TWO 德宏：推薦等級為 等待回檔；AI 動作為 等待；交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；風險報酬比 1:0.63 低於 0.9 / 1326.TW 台化：推薦等級為 等待回檔；AI 動作為 等待；交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；風險報酬比 1:0.56 低於 0.9",
-      "id": "decision-1791442297434-89560f4a394aa",
-      "createdAt": "2026-10-08T06:51:37.434Z",
-      "tradingDate": "2026-10-08"
-    },
-    {
-      "symbol": "3017.TW",
-      "name": "奇鋐",
-      "decision": "賣出",
-      "reason": "剩餘部位低於 3,000 元，不再零碎減碼，直接結束交易。",
-      "finalScore": 56,
-      "tradeStyle": "波段持有",
-      "automationAction": "小量試單",
-      "id": "decision-1791442264930-45882188a6d6f",
-      "createdAt": "2026-10-08T06:51:04.930Z",
-      "tradingDate": "2026-10-08"
     }
   ],
   "equity": [
+    {
+      "id": "equity-1798119729442-da645dab6d84b",
+      "createdAt": "2026-12-24T13:42:09.442Z",
+      "tradingDate": "2026-12-24",
+      "cash": 90222.8499999999,
+      "positionValue": 9904,
+      "totalEquity": 100126.8499999999,
+      "realizedPnl": 126.8499999999915
+    },
     {
       "id": "equity-1798095316866-25bc36bdf43c7",
       "createdAt": "2026-12-24T06:55:16.866Z",
@@ -16070,17 +16058,8 @@
       "positionValue": 27027,
       "totalEquity": 97530.94999999992,
       "realizedPnl": -2694.0500000000043
-    },
-    {
-      "id": "equity-1786607321089-350b11df6b212",
-      "createdAt": "2026-08-13T07:48:41.089Z",
-      "tradingDate": "2026-08-13",
-      "cash": 70269.54999999993,
-      "positionValue": 27261.4,
-      "totalEquity": 97530.94999999992,
-      "realizedPnl": -2654.8500000000045
     }
   ],
-  "lastRunAt": "2026-12-24T06:54:47.604Z",
+  "lastRunAt": "2026-12-24T13:41:39.328Z",
   "strategyVersion": "risk-guard-v2-2026-08-13"
 }
