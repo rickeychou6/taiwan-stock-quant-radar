@@ -1,15 +1,15 @@
 {
   "initialCapital": 100000,
-  "cash": 90222.8499999999,
+  "cash": 95174.8499999999,
   "realizedPnl": 126.8499999999915,
   "positions": [
     {
       "id": "position-1798095316866-2f5c556a1965b",
       "symbol": "3023.TW",
       "name": "信邦",
-      "shares": 32,
+      "shares": 16,
       "entryPrice": 309.5,
-      "entryAmount": 9904,
+      "entryAmount": 4952,
       "stopLossPrice": 275.31,
       "takeProfit1": 342.16,
       "takeProfit2": 369.37,
@@ -19,13 +19,31 @@
       "automationAction": "小量試單",
       "positionSizePct": 20,
       "lastPrice": 309.5,
-      "lastValue": 9904,
+      "lastValue": 4952,
       "unrealizedPnl": 0,
       "unrealizedPnlPct": 0,
-      "lastAnalysisAt": "2026-12-24T13:41:51.728Z"
+      "lastAnalysisAt": "2026-12-25T07:13:37.755Z"
     }
   ],
   "trades": [
+    {
+      "side": "PARTIAL_SELL",
+      "symbol": "3023.TW",
+      "name": "信邦",
+      "price": 309.5,
+      "shares": 16,
+      "amount": 4952,
+      "costBasis": 4952,
+      "realizedPnl": 0,
+      "realizedPnlPct": 0,
+      "cashAfter": 95174.8499999999,
+      "reason": "AI 顯示減碼訊號：第一目標 342.16 元 先賣 1/3 到 1/2，第二目標 369.37 元 再分批。",
+      "source": "github-actions-real-time-analysis",
+      "positionId": "position-1798095316866-2f5c556a1965b",
+      "id": "trade-1798182817755-82bae024a1cab",
+      "createdAt": "2026-12-25T07:13:37.755Z",
+      "tradingDate": "2026-12-25"
+    },
     {
       "side": "BLOCKED_SELL",
       "symbol": "3023.TW",
@@ -8284,24 +8302,39 @@
       "id": "trade-1786084909507-51a505407336b",
       "createdAt": "2026-08-07T06:41:49.507Z",
       "tradingDate": "2026-08-07"
-    },
-    {
-      "side": "BLOCKED_SELL",
-      "symbol": "8112.TW",
-      "name": "至上",
-      "price": 91.3,
-      "shares": 0,
-      "amount": 0,
-      "cashAfter": 80658.34999999995,
-      "reason": "禁止當沖：AI 顯示減碼訊號：短線目標先看 100.26 元；若隔日開高無量，先減碼。。今天買進的股票不可今天賣出，延到下一個交易日再檢查。",
-      "source": "github-actions-real-time-analysis",
-      "positionId": "position-1786074232174-119afd0a2c20c",
-      "id": "trade-1786080193060-ff242bf7ac76c",
-      "createdAt": "2026-08-07T05:23:13.060Z",
-      "tradingDate": "2026-08-07"
     }
   ],
   "decisions": [
+    {
+      "symbol": "MARKET",
+      "name": "全市場",
+      "decision": "沒有買入",
+      "reason": "全市場推薦清單沒有同時符合買入候選/可小量試單、AI 可開倉/小量試單與禁當沖限制。",
+      "id": "decision-1798182832212-b8f125ca5e433",
+      "createdAt": "2026-12-25T07:13:52.212Z",
+      "tradingDate": "2026-12-25"
+    },
+    {
+      "symbol": "RISK-GATE",
+      "name": "自動交易風控",
+      "decision": "過濾候選",
+      "reason": "2851.TW 中再保：交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；風險報酬比 1:0.74 低於 0.9 / 6108.TW 競國：AI 分數 55 低於 58；3-5 天上漲機率 52% 低於 56%；今日漲幅 10% 過熱，避免追高 / 3443.TW 創意：交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；AI 分數 55 低於 58；3-5 天上漲機率 55% 低於 56% / 1591.TWO 駿吉-KY：交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；3-5 天上漲機率 49% 低於 56% / 3706.TW 神達：推薦等級為 等待回檔；AI 動作為 等待；交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；風險報酬比 1:0.41 低於 0.9",
+      "id": "decision-1798182832212-25ac27bec96fd",
+      "createdAt": "2026-12-25T07:13:52.212Z",
+      "tradingDate": "2026-12-25"
+    },
+    {
+      "symbol": "3023.TW",
+      "name": "信邦",
+      "decision": "部分賣出",
+      "reason": "AI 顯示減碼訊號：第一目標 342.16 元 先賣 1/3 到 1/2，第二目標 369.37 元 再分批。",
+      "finalScore": 65,
+      "tradeStyle": "波段持有",
+      "automationAction": "小量試單",
+      "id": "decision-1798182817756-78720d0dbe0f8",
+      "createdAt": "2026-12-25T07:13:37.756Z",
+      "tradingDate": "2026-12-25"
+    },
     {
       "symbol": "MARKET",
       "name": "全市場",
@@ -13683,42 +13716,18 @@
       "id": "decision-1791465631928-24cd79ae25a69",
       "createdAt": "2026-10-08T13:20:31.928Z",
       "tradingDate": "2026-10-08"
-    },
-    {
-      "symbol": "6147.TWO",
-      "name": "頎邦",
-      "decision": "禁止當沖，暫不賣",
-      "reason": "AI 顯示減碼訊號：第一目標 247.86 元 先賣 1/3 到 1/2，第二目標 266.07 元 再分批。",
-      "finalScore": 60,
-      "tradeStyle": "波段持有",
-      "automationAction": "小量試單",
-      "id": "decision-1791465615143-c305a777d0d9f",
-      "createdAt": "2026-10-08T13:20:15.143Z",
-      "tradingDate": "2026-10-08"
-    },
-    {
-      "symbol": "2409.TW",
-      "name": "友達",
-      "decision": "禁止當沖，暫不賣",
-      "reason": "AI 顯示減碼訊號：第一目標 43.55 元 先賣 1/3 到 1/2，第二目標 47.24 元 再分批。",
-      "finalScore": 58,
-      "tradeStyle": "波段持有",
-      "automationAction": "小量試單",
-      "id": "decision-1791465613915-483783bfa8e48",
-      "createdAt": "2026-10-08T13:20:13.915Z",
-      "tradingDate": "2026-10-08"
-    },
-    {
-      "symbol": "RISK-GATE",
-      "name": "每日買進上限",
-      "decision": "暫停買入",
-      "reason": "今日已買進 2 檔，避免同一天行情誤判時一起套住。",
-      "id": "decision-1791442297435-854fb179f8c85",
-      "createdAt": "2026-10-08T06:51:37.435Z",
-      "tradingDate": "2026-10-08"
     }
   ],
   "equity": [
+    {
+      "id": "equity-1798182832212-033cc33cc31f9",
+      "createdAt": "2026-12-25T07:13:52.212Z",
+      "tradingDate": "2026-12-25",
+      "cash": 95174.8499999999,
+      "positionValue": 4952,
+      "totalEquity": 100126.8499999999,
+      "realizedPnl": 126.8499999999915
+    },
     {
       "id": "equity-1798119729442-da645dab6d84b",
       "createdAt": "2026-12-24T13:42:09.442Z",
@@ -16049,17 +16058,8 @@
       "positionValue": 27027,
       "totalEquity": 97530.94999999992,
       "realizedPnl": -2694.0500000000043
-    },
-    {
-      "id": "equity-1786615909143-1bb69c4680849",
-      "createdAt": "2026-08-13T10:11:49.143Z",
-      "tradingDate": "2026-08-13",
-      "cash": 70503.94999999992,
-      "positionValue": 27027,
-      "totalEquity": 97530.94999999992,
-      "realizedPnl": -2694.0500000000043
     }
   ],
-  "lastRunAt": "2026-12-24T13:41:39.328Z",
+  "lastRunAt": "2026-12-25T07:13:30.955Z",
   "strategyVersion": "risk-guard-v2-2026-08-13"
 }
