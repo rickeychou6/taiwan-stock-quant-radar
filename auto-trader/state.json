@@ -8294,6 +8294,15 @@
       "name": "全市場",
       "decision": "推薦雷達失敗",
       "reason": "This operation was aborted",
+      "id": "decision-1798639790322-fa3edff372095",
+      "createdAt": "2026-12-30T14:09:50.322Z",
+      "tradingDate": "2026-12-30"
+    },
+    {
+      "symbol": "MARKET",
+      "name": "全市場",
+      "decision": "推薦雷達失敗",
+      "reason": "This operation was aborted",
       "id": "decision-1798615949509-13d0aed45c045",
       "createdAt": "2026-12-30T07:32:29.509Z",
       "tradingDate": "2026-12-30"
@@ -13667,21 +13676,18 @@
       "id": "decision-1791817996009-55517da274a22",
       "createdAt": "2026-10-12T15:13:16.009Z",
       "tradingDate": "2026-10-12"
-    },
-    {
-      "symbol": "2408.TW",
-      "name": "南亞科",
-      "decision": "買進",
-      "reason": "突破量能需維持 1.2 倍以上；若無量，等回測 509.07 元。",
-      "finalScore": 61,
-      "tradeStyle": "波段持有",
-      "automationAction": "小量試單",
-      "id": "decision-1791787677250-01d468d498c54",
-      "createdAt": "2026-10-12T06:47:57.250Z",
-      "tradingDate": "2026-10-12"
     }
   ],
   "equity": [
+    {
+      "id": "equity-1798639790322-ea0f09b74a5a7",
+      "createdAt": "2026-12-30T14:09:50.322Z",
+      "tradingDate": "2026-12-30",
+      "cash": 100234.8499999999,
+      "positionValue": 0,
+      "totalEquity": 100234.8499999999,
+      "realizedPnl": 234.8499999999915
+    },
     {
       "id": "equity-1798615949509-01eaa63a5f474",
       "createdAt": "2026-12-30T07:32:29.509Z",
@@ -16012,17 +16018,8 @@
       "positionValue": 27892.800000000003,
       "totalEquity": 96664.84999999992,
       "realizedPnl": -3264.900000000004
-    },
-    {
-      "id": "equity-1786936397351-45b8c8884190f",
-      "createdAt": "2026-08-17T03:13:17.351Z",
-      "tradingDate": "2026-08-17",
-      "cash": 68772.04999999992,
-      "positionValue": 27971.7,
-      "totalEquity": 96743.74999999991,
-      "realizedPnl": -3264.900000000004
     }
   ],
-  "lastRunAt": "2026-12-30T07:29:29.507Z",
+  "lastRunAt": "2026-12-30T14:06:50.321Z",
   "strategyVersion": "risk-guard-v2-2026-08-13"
 }
