@@ -8292,6 +8292,15 @@
     {
       "symbol": "MARKET",
       "name": "全市場",
+      "decision": "推薦雷達失敗",
+      "reason": "This operation was aborted",
+      "id": "decision-1798615949509-13d0aed45c045",
+      "createdAt": "2026-12-30T07:32:29.509Z",
+      "tradingDate": "2026-12-30"
+    },
+    {
+      "symbol": "MARKET",
+      "name": "全市場",
       "decision": "沒有買入",
       "reason": "全市場推薦清單沒有同時符合買入候選/可小量試單、AI 可開倉/小量試單與禁當沖限制。",
       "id": "decision-1798556181959-1108b3e913276",
@@ -13670,18 +13679,18 @@
       "id": "decision-1791787677250-01d468d498c54",
       "createdAt": "2026-10-12T06:47:57.250Z",
       "tradingDate": "2026-10-12"
-    },
-    {
-      "symbol": "RISK-GATE",
-      "name": "自動交易風控",
-      "decision": "過濾候選",
-      "reason": "1710.TW 東聯：推薦等級為 等待回檔；AI 動作為 續抱；風險報酬比 1:0.7 低於 0.9 / 4178.TW 永笙-KY：交易模式仍是區間等待，機器人不主動買入等待型訊號；短線模式 區間等待 不夠明確；風險報酬比 1:0.72 低於 0.9；今日跌幅 -5.1% 偏弱，避免接刀 / 2302.TW 麗正：風險報酬比 1:0.79 低於 0.9 / 3026.TW 禾伸堂：今日跌幅 -4.22% 偏弱，避免接刀 / 6226.TW 光鼎：AI 分數 51 低於 58",
-      "id": "decision-1791787677249-be2d5c60043af",
-      "createdAt": "2026-10-12T06:47:57.249Z",
-      "tradingDate": "2026-10-12"
     }
   ],
   "equity": [
+    {
+      "id": "equity-1798615949509-01eaa63a5f474",
+      "createdAt": "2026-12-30T07:32:29.509Z",
+      "tradingDate": "2026-12-30",
+      "cash": 100234.8499999999,
+      "positionValue": 0,
+      "totalEquity": 100234.8499999999,
+      "realizedPnl": 234.8499999999915
+    },
     {
       "id": "equity-1798556181959-d101595eaff52",
       "createdAt": "2026-12-29T14:56:21.959Z",
@@ -16012,17 +16021,8 @@
       "positionValue": 27971.7,
       "totalEquity": 96743.74999999991,
       "realizedPnl": -3264.900000000004
-    },
-    {
-      "id": "equity-1786932873319-527e52298f65c",
-      "createdAt": "2026-08-17T02:14:33.319Z",
-      "tradingDate": "2026-08-17",
-      "cash": 68772.04999999992,
-      "positionValue": 27866,
-      "totalEquity": 96638.04999999992,
-      "realizedPnl": -3264.900000000004
     }
   ],
-  "lastRunAt": "2026-12-29T14:54:01.264Z",
+  "lastRunAt": "2026-12-30T07:29:29.507Z",
   "strategyVersion": "risk-guard-v2-2026-08-13"
 }
